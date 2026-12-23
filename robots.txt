@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /details/
-Disallow: /soy-brief/
 Sitemap: https://shop.dailygungang.com/sitemap.xml
