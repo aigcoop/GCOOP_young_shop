@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
 <title>전용 양액 발아콩 전임상 브리프</title>
+<meta name="robots" content="noindex, nofollow">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 :root{ /* 단일 테마(밝은 바탕). 세로 스크롤 10구역, 구역마다 글+그래프 2단 → 휴대폰에서 1단 */
@@ -71,14 +71,14 @@ summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-of
 .hero .lead{margin:18px auto 0}
 .shot{margin:0;position:relative;border-radius:24px;overflow:hidden;box-shadow:0 24px 50px -30px rgba(27,42,42,.45)}
 .shot img{display:block;width:100%;height:auto}
-.shot figcaption{position:absolute;right:10px;bottom:8px;font-size:10.5px;color:#fff;background:rgba(27,42,42,.45);padding:2px 8px;border-radius:999px}
+.shot figcaption{position:absolute;right:10px;bottom:8px;font-size:10px;font-weight:600;letter-spacing:.04em;color:#fff;background:rgba(27,42,42,.38);padding:1px 7px;border-radius:999px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:22px}
 .chips span{font-size:13.5px;font-weight:600;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px}
 @media (min-width:900px){.hero-grid{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:44px;align-items:center;text-align:left;padding-top:36px}.hero .eyebrow,.chips{justify-content:flex-start}.hero .lead{margin-left:0}.hero .wrap{max-width:1080px}}
 </style>
 <header class="hero">
   <div class="wrap">
-    <div class="bar"><b>(주)건강할권리</b><span class="draft">시안 · 수치 확정 전</span></div>
+    <div class="bar"><b>(주)건강할권리</b><span class="draft">최종 보고서 2026. 11. 25. 기준</span></div>
     <div class="hero-grid">
       <div>
         <div class="eyebrow">SPROUTED SOYBEAN STICK</div>
@@ -86,19 +86,63 @@ summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-of
         <p class="lead">재배 방식부터 다르게 설계한 발아콩 분말 스틱입니다. 전북대학교 산학협력단의 동물실험 자료를 함께 담았습니다.</p>
         <div class="chips"><span>1포 2g 분말 스틱</span><span>전용 양액 재배</span><span>전북대 산학협력단 연구용역</span></div>
       </div>
-      <figure class="shot"><img src="img/hero.jpg" alt="흰 그릇에 담긴 발아콩" width="1280" height="720"><figcaption>AI 생성 이미지 · 시안용</figcaption></figure>
+      <figure class="shot"><img src="img/hero.jpg" alt="흰 그릇에 담긴 발아콩" width="1280" height="720"><figcaption>AI</figcaption></figure>
     </div>
   </div>
 </header>
 
 <style>
 .nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-top:8px;padding-bottom:8px}
+.nav{display:flex;align-items:center}
+.nav .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;padding:8px 28px 8px 8px;flex:1;min-width:0;margin:0;max-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent)}
+.nav .wrap::-webkit-scrollbar{display:none}
+.mbtn{flex:none;display:flex;align-items:center;gap:8px;margin:7px 0 7px 14px;padding:9px 15px;border:0;border-radius:10px;background:var(--accent);color:#fff;font:800 14.5px var(--body);cursor:pointer;box-shadow:0 6px 14px -8px rgba(14,124,107,.9)}
+.mbtn:hover{background:#0a6657}
+.mbtn i{display:block;width:18px;height:12px;border-top:2px solid currentColor;border-bottom:2px solid currentColor;position:relative}
+.mbtn i::after{content:"";position:absolute;left:0;right:0;top:3px;border-top:2px solid currentColor}
+.mbtn:focus-visible,.drawer a:focus-visible,.dclose:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.dim{position:fixed;inset:0;background:rgba(27,42,42,.38);opacity:0;pointer-events:none;transition:opacity .25s;z-index:20}
+.drawer{position:fixed;top:0;left:0;bottom:0;width:min(86vw,340px);background:#fff;z-index:21;transform:translateX(-102%);transition:transform .28s cubic-bezier(.2,.7,.2,1);display:flex;flex-direction:column;box-shadow:20px 0 50px -30px rgba(27,42,42,.5);visibility:hidden}
+.menu-open .dim{opacity:1;pointer-events:auto}.menu-open .drawer{transform:none;visibility:visible}
+.dhead{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;border-bottom:1px solid var(--line)}
+.dhead b{font-size:16px;color:var(--navy)}
+.dclose{width:36px;height:36px;border:0;border-radius:50%;background:var(--tint);font-size:20px;line-height:1;color:var(--ink2);cursor:pointer}
+.dbody{overflow-y:auto;padding:0 0 28px}
+.dbody h3{font-size:14.5px;letter-spacing:.02em;color:#fff;background:var(--accent);margin:14px 0 2px;padding:10px 20px;font-weight:800}.dbody h3:first-child{margin-top:0}
+.dbody a{display:flex;gap:12px;align-items:baseline;padding:12px 4px;margin:0 20px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:15.5px;font-weight:600}
+.dbody a span{flex:none;width:5.6em;white-space:nowrap;font-size:11.5px;font-weight:700;color:var(--muted);letter-spacing:.06em}
+.dbody a:hover{color:var(--accent)}
+@media (min-width:900px){.mbtn{margin-left:max(14px,calc((100vw - 1080px)/2 + 20px))}}
 .nav a{flex:none;font-size:13.5px;font-weight:600;color:var(--ink2);text-decoration:none;padding:7px 13px;border-radius:999px}
 .nav a:hover{background:var(--tint);color:var(--accent)}
 section{scroll-margin-top:52px}
 </style>
-<nav class="nav" aria-label="구역 이동"><div class="wrap"><a href="#intro">제품</a><a href="#material">소재</a><a href="#design">시험 개요</a><a href="#summary">결과 요약</a><a href="#p1">제1형 모델</a><a href="#p3">제2형 모델</a><a href="#safety">용량 구간</a><a href="#faq">자주 하는 질문</a><a href="#product">섭취 안내</a></div></nav>
+<nav class="nav" aria-label="구역 이동"><button class="mbtn" id="mbtn" type="button" aria-expanded="false" aria-controls="drawer"><i aria-hidden="true"></i>목차</button><div class="wrap"><a href="#intro">제품</a><a href="#material">소재</a><a href="#design">시험 개요</a><a href="#summary">결과 요약</a><a href="#p1">제1형 모델</a><a href="#p3">제2형 모델</a><a href="#p6">장기 지표</a><a href="#safety">용량 구간</a><a href="#faq">자주 하는 질문</a><a href="#product">제품 안내</a></div></nav>
+<div class="dim" id="dim"></div>
+<aside class="drawer" id="drawer" aria-label="전체 목차" aria-hidden="true">
+  <div class="dhead"><b>전체 목차</b><button class="dclose" id="dclose" type="button" aria-label="목차 닫기">×</button></div>
+  <div class="dbody">
+    <h3>제품</h3>
+    <a href="#intro"><span>PRODUCT</span>제품 소개</a>
+    <a href="#material"><span>소재</span>전용 양액 재배와 생물 전환</a>
+    <a href="#product"><span>안내</span>제품 정보와 문의</a>
+    <h3>시험 개요</h3>
+    <a href="#design"><span>개요</span>두 가지 마우스 모델과 실험군</a>
+    <a href="#summary"><span>요약</span>확인한 6가지 지표</a>
+    <h3>제1형 당뇨 모델 (STZ)</h3>
+    <a href="#p1"><span>POINT 01</span>혈당 변화</a>
+    <a href="#p2"><span>POINT 02</span>간 수치(ALT) 변화</a>
+    <h3>제2형 당뇨 모델 (db/db)</h3>
+    <a href="#p3"><span>POINT 03</span>당화혈색소 변화</a>
+    <a href="#p4"><span>POINT 04</span>공복혈당 변화</a>
+    <a href="#p5"><span>POINT 05</span>식이·다갈·다뇨 변화</a>
+    <a href="#p6"><span>POINT 06</span>혈청 인슐린과 장기 지표</a>
+    <h3>참고</h3>
+    <a href="#safety"><span>용량</span>안전성 지표와 용량 구간</a>
+    <a href="#faq"><span>Q&amp;A</span>자주 하는 질문</a>
+    <a href="#glossary"><span>용어</span>모델과 지표 안내</a>
+  </div>
+</aside>
 <!-- 제품 소개 -->
 <style>
 .feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
@@ -110,9 +154,9 @@ section{scroll-margin-top:52px}
 <section class="ctr" id="intro">
   <div class="wrap">
     <div class="eyebrow">PRODUCT</div>
-    <h2>물에 타서 간편하게,<br>하루 한 포로 챙기는 발아콩</h2>
-    <p class="lead">고운 분말을 개별 스틱에 담아 어디서든 꺼내 드실 수 있습니다.</p>
-    <figure class="shot" style="margin-top:30px"><img src="img/pack.jpg" alt="무지 상자와 스틱 포장 예시" width="1280" height="720" loading="lazy"><figcaption>AI 생성 예시 이미지 · 실제 제품 사진으로 교체 예정</figcaption></figure>
+    <h2>전용 양액 재배 발아콩을<br>2g 스틱 한 포에</h2>
+    <p class="lead">재배 단계부터 설계한 발아콩을 분말로 만들어 개별 스틱에 담았습니다.</p>
+    <figure class="shot" style="margin-top:30px"><img src="img/pack.jpg" alt="무지 상자와 스틱 포장 예시" width="1280" height="720" loading="lazy"><figcaption>AI</figcaption></figure>
     <div class="feat">
       <div><b>2g 스틱</b><span>한 포씩 뜯어 쓰는 개별 포장</span></div>
       <div><b>전용 양액 재배</b><span>재배 단계부터 설계한 발아콩</span></div>
@@ -141,7 +185,7 @@ section{scroll-margin-top:52px}
       <div class="card"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="var(--accent-soft)"/><g fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="24,13 33,18.5 33,29.5 24,35 15,29.5 15,18.5"/><circle cx="24" cy="24" r="3"/><path d="M33 18.5l4-2.5M15 29.5l-4 2.5"/></g></svg><h3>생리활성 물질 유도</h3><p>이소플라본, 안토시아닌, D-피니톨 등의 활성이 유도되는 것으로 보고서는 설명합니다.</p></div>
     </div>
     <div class="two">
-      <figure class="shot"><img src="img/farm.jpg" alt="양액으로 키우는 콩 새싹 재배 시설" width="1280" height="720" loading="lazy"><figcaption>AI 생성 이미지 · 실제 재배 현장 사진으로 교체 예정</figcaption></figure>
+      <figure class="shot"><img src="img/farm.jpg" alt="양액으로 키우는 콩 새싹 재배 시설" width="1280" height="720" loading="lazy"><figcaption>AI</figcaption></figure>
       <ul class="points" style="margin-top:0">
         <li><b>D-피니톨</b>은 체내에서 D-카이로이노시톨로 전환되어 인슐린 수용체 하위 신호에 관여하는 물질로 알려져 있습니다.</li>
         <li>발아콩은 <b>알파아밀라제·알파글루코시다제</b> 활성 억제와 관련해 연구되어 온 소재입니다.</li>
@@ -167,13 +211,13 @@ section{scroll-margin-top:52px}
   <div class="wrap">
     <div class="eyebrow">시험 개요</div>
     <h2>제1형과 제2형, 두 가지 마우스 모델에서 평가했습니다</h2>
-    <p class="lead">수행 기관은 전북대학교 약품분석학실험실이며, (주)건강할권리가 의뢰했습니다.</p>
-    <figure class="shot" style="margin-top:28px"><img src="img/lab.jpg" alt="실험실에서 피펫으로 시료를 다루는 손" width="1280" height="720" loading="lazy"><figcaption>AI 생성 이미지 · 시안용</figcaption></figure>
+    <p class="lead">(주)건강할권리가 의뢰하고 전북대학교 약품분석실험실에서 수행했습니다. 전북대학교 산학협력단이 2026년 11월 25일 최종 보고서로 제출했습니다.</p>
+    <figure class="shot" style="margin-top:28px"><img src="img/lab.jpg" alt="실험실에서 피펫으로 시료를 다루는 손" width="1280" height="720" loading="lazy"><figcaption>AI</figcaption></figure>
     <div class="models">
       <div class="card"><div class="tag">TYPE 1 MODEL</div><h3>STZ 유도 마우스</h3>
-        <dl><dt>기간</dt><dd>18일</dd><dt>특징</dt><dd>스트렙토조토신으로 췌장 베타세포를 손상시킨 인슐린 결핍 모델</dd><dt>평가</dt><dd>체중, 혈당, OGTT, 혈청 ALT·AST, 간 중량</dd><dt>비교약물</dt><dd>Empagliflozin 10mg/kg</dd></dl></div>
+        <dl><dt>기간</dt><dd>18일</dd><dt>특징</dt><dd>스트렙토조토신으로 췌장 베타세포를 손상시킨 인슐린 결핍 모델</dd><dt>평가</dt><dd>체중, 혈당, OGTT, 혈청 인슐린, ALT·AST, 간 중량</dd><dt>비교약물</dt><dd>Empagliflozin 10mg/kg</dd></dl></div>
       <div class="card"><div class="tag">TYPE 2 MODEL</div><h3>db/db 마우스</h3>
-        <dl><dt>기간</dt><dd>56일</dd><dt>특징</dt><dd>렙틴 수용체 유전자 결함에 따른 과식·비만·인슐린 저항성 모델</dd><dt>평가</dt><dd>식이 섭취량, 다갈·다뇨, 체중, 공복혈당, HbA1c, OGTT, 간·신장 중량</dd><dt>투여</dt><dd>BS2 분말 100mg/kg, 비교약물(PC)</dd></dl></div>
+        <dl><dt>기간</dt><dd>56일</dd><dt>특징</dt><dd>렙틴 수용체 유전자 결함에 따른 과식·비만·인슐린 저항성 모델</dd><dt>평가</dt><dd>식이 섭취량, 다갈·다뇨, 체중, 공복혈당, HbA1c, OGTT, 혈청 인슐린, AST·ALT, 간·신장 중량</dd><dt>투여</dt><dd>BS2 분말 100mg/kg, 비교약물(PC)</dd></dl></div>
     </div>
     <div class="card groups">
       <div class="fig-title">실험군 표기</div>
@@ -198,9 +242,9 @@ section{scroll-margin-top:52px}
 .band div{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;background:linear-gradient(180deg,rgba(255,255,255,.62),rgba(255,255,255,.2))}
 .band b{font-size:clamp(22px,3.6vw,34px);font-weight:800;color:var(--ink);line-height:1.35}
 .band span{font-size:15px;color:var(--ink2);margin-top:8px}
-.band small{position:absolute;right:10px;bottom:8px;font-size:10.5px;color:#fff;background:rgba(27,42,42,.45);padding:2px 8px;border-radius:999px}
+.band small{position:absolute;right:10px;bottom:8px;font-size:10px;font-weight:600;letter-spacing:.04em;color:#fff;background:rgba(27,42,42,.38);padding:1px 7px;border-radius:999px}
 </style>
-<section class="band" aria-label="원료 사진"><img src="img/bean.jpg" alt="콩, 발아콩, 콩 분말" width="1280" height="720"><div><b>콩에서 발아콩으로,<br>발아콩에서 고운 분말로</b><span>그리고 그 결과를 동물실험으로 확인했습니다</span></div><small>AI 생성 이미지 · 시안용</small></section>
+<section class="band" aria-label="원료 사진"><img src="img/bean.jpg" alt="콩, 발아콩, 콩 분말" width="1280" height="720"><div><b>콩에서 발아콩으로,<br>발아콩에서 고운 분말로</b><span>그리고 그 결과를 동물실험으로 확인했습니다</span></div><small>AI</small></section>
 
 <!-- 요약 -->
 <style>
@@ -246,14 +290,14 @@ h2 em{font-style:normal;color:var(--accent)}
 .lg i{display:inline-block;width:26px;height:0;border-top:2.5px solid var(--accent);position:relative}
 .lg i::after{content:"";position:absolute;left:8px;top:-6.5px;width:10px;height:10px;background:var(--accent)}
 .lg i.c{border-top:2.5px dashed var(--s-ctrl)}.lg i.c::after{background:var(--s-ctrl);border-radius:50%}
-.lg i.d{border-top-color:var(--s-drug)}.lg i.d::after{background:var(--s-drug);transform:rotate(45deg)}
+.lg i.b{border-top-color:#5bb8a6}.lg i.b::after{background:#5bb8a6}.lg i.d{border-top-color:var(--s-drug)}.lg i.d::after{background:var(--s-drug);transform:rotate(45deg)}
 .pt .points{text-align:left;max-width:560px;margin:22px auto 0}
 details.more{margin-top:26px;text-align:left}
 details.more>summary{list-style:none;text-align:center;border:1px solid var(--accent);border-radius:999px;padding:11px 20px;max-width:300px;margin:0 auto;font-size:14px;background:var(--paper)}
 details.more>summary::-webkit-details-marker{display:none}
 details.more>summary::after{content:" ＋"}
 details.more[open]>summary::after{content:" −"}
-details.more .stack{display:grid;gap:16px;margin-top:20px}
+details.more .stack{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:20px}
 .liver{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
 .liver>div{min-width:0;border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--paper)}
 .liver .v{font-size:clamp(16px,4.6vw,22px);font-weight:700}.liver .k{font-size:12.5px;color:var(--muted)}
@@ -261,96 +305,143 @@ details.more .stack{display:grid;gap:16px;margin-top:20px}
 </style>
 
 <!-- POINT 01 -->
-<section class="pt" id="p1">
+<section class="pt split" id="p1">
   <div class="wrap">
     <div class="ptbar"><span>POINT</span><span>01</span></div>
-    <h2>제1형 당뇨 모델에서의<br><em>혈당 변화</em></h2>
+    <div class="pthead"><h2>제1형 당뇨 모델에서의<br><em>혈당 변화</em></h2>
     <div class="ck" aria-hidden="true" style="margin-top:26px"></div>
-    <p class="lead">18일차 혈당이 대조군보다<br><b>BS2 16.8%, BS3 32.7% 낮게</b> 측정됨</p>
-    <div class="figbox"><div class="t">18일차 혈당의 변화</div><div class="u">Glucose (mg/dL)</div>
-      <div class="lg"><span><i class="c"></i>STZ 대조군</span><span><i></i>전용 양액 발아콩</span></div>
-      <div class="chart" id="k1"></div><ul class="tspec"><li>대상: STZ 유도 마우스 (제1형 당뇨 모델)</li><li>시험군: 전용 양액 재배 발아콩 BS2(저농도), BS3(중간농도)</li><li>기간: 18일</li><li>비교약물(Empagliflozin 10mg/kg): 196.4mg/dL</li></ul><div class="tsrc">※ 출처: 전북대학교 산학협력단 연구용역 보고서 Fig 2<br>※ 동물실험 결과가 사람에게 동일하게 적용되는 것은 아닙니다.</div></div>
+    <p class="lead">18일차 혈당이 STZ 대조군보다<br><b>BS2 16.8%, BS3 32.7% 낮게</b> 측정됨</p></div>
+    <div class="figbox"><div class="t">혈당의 변화</div><div class="u">Blood glucose (mg/dL)</div>
+      <div class="lg"><span><i class="c"></i>STZ 대조군</span><span><i class="b"></i>BS2</span><span><i></i>BS3</span></div>
+      <div class="chart tr" id="k1"></div>
+      <ul class="tspec"><li>대상: STZ 유도 마우스 (제1형 당뇨 모델)</li><li>시험군: 전용 양액 재배 발아콩 BS2(저농도), BS3(중간농도)</li><li>기간: 18일 (3일차~18일차 측정)</li><li>18일차 비교약물(Empagliflozin 10mg/kg): 196.4mg/dL</li></ul>
+      <div class="tsrc">※ 출처: 전북대학교 산학협력단 연구용역 보고서 Fig 2, 시험 원자료<br>※ 동물실험 결과가 사람에게 동일하게 적용되는 것은 아닙니다.</div></div>
     <details class="more"><summary>전체 실험군 데이터 보기</summary><div class="stack">
-      <div class="card"><div class="fig-title">18일차 혈당 · 전체 6개 군</div><div class="fig-sub">mg/dL</div><div class="chart" id="c1"></div></div>
-      <div class="card"><div class="fig-title">OGTT 포도당 투여 120분 후 혈당</div><div class="fig-sub">mg/dL · 보고서 본문에 수치가 기재된 4개 군 (원문 Fig 3)</div><div class="chart" id="c2"></div></div>
+      <div class="card"><div class="fig-title">18일차 혈당 · 전체 7개 군</div><div class="fig-sub">mg/dL</div><div class="chart" id="c1"></div></div>
+      <div class="card"><div class="fig-title">경구 당부하 검사(OGTT) 혈당 곡선</div><div class="fig-sub">mg/dL · 포도당 투여 후 0~120분 (보고서 Fig 3, 시험 원자료)</div><div class="chart" id="c2"></div>
+        <p class="src">120분 혈당: STZ 538.6, BS1 539.2, BS2 441.0, BS3 416.3mg/dL</p></div>
+      <div class="card"><div class="fig-title">OGTT 곡선하면적(AUC)</div><div class="fig-sub">시험 원자료 기준</div><div class="chart" id="c9"></div></div>
     </div></details>
   </div>
 </section>
 
 <!-- POINT 02 -->
-<section class="pt" id="p2">
+<section class="pt split" id="p2">
   <div class="wrap">
     <div class="ptbar"><span>POINT</span><span>02</span></div>
-    <h2>제1형 당뇨 모델에서의<br><em>간 수치(ALT) 변화</em></h2>
+    <div class="pthead"><h2>제1형 당뇨 모델에서의<br><em>간 수치(ALT) 변화</em></h2>
     <div class="ck" aria-hidden="true" style="margin-top:26px"></div>
-    <p class="lead">대조군에서 약 6배 올랐던 ALT가<br><b>정상 범위(25~60U/L) 안</b>으로 측정됨</p>
+    <p class="lead">대조군에서 약 6배 올랐던 ALT가<br><b>정상 범위(25~60U/L) 안</b>으로 측정됨</p></div>
     <div class="figbox"><div class="t">혈청 ALT의 변화</div><div class="u">ALT (U/L)</div>
       <div class="lg"><span><i class="c"></i>STZ 대조군</span><span><i></i>전용 양액 발아콩</span></div>
-      <div class="chart" id="k2"></div><ul class="tspec"><li>대상: STZ 유도 마우스 (제1형 당뇨 모델)</li><li>시험군: 전용 양액 재배 발아콩 BS2(저농도), BS3(중간농도)</li><li>기간: 18일</li><li>정상 마우스 25.62 / 비교약물 45.17U/L · 옅은 띠는 정상 범위</li></ul><div class="tsrc">※ 출처: 전북대학교 산학협력단 연구용역 보고서 Fig 6<br>※ 동물실험 결과가 사람에게 동일하게 적용되는 것은 아닙니다.</div></div>
+      <div class="chart" id="k2"></div>
+      <ul class="tspec"><li>대상: STZ 유도 마우스 (제1형 당뇨 모델)</li><li>시험군: 전용 양액 재배 발아콩 BS2(저농도), BS3(중간농도)</li><li>기간: 18일</li><li>정상 마우스 25.62 / 비교약물 45.17U/L · 옅은 띠는 정상 범위</li></ul>
+      <div class="tsrc">※ 출처: 전북대학교 산학협력단 연구용역 보고서 Fig 6, 시험 원자료 (오차 막대: 원자료 표준편차)<br>※ 동물실험 결과가 사람에게 동일하게 적용되는 것은 아닙니다.</div></div>
     <details class="more"><summary>전체 실험군 데이터 보기</summary><div class="stack">
-      <div class="card"><div class="fig-title">혈청 ALT · 수치가 기재된 6개 군</div><div class="fig-sub">U/L · BS1은 보고서 본문에 수치가 없어 제외</div><div class="chart" id="c3"></div></div>
-      <div class="card"><div class="fig-title">간 중량 (mg)</div>
-        <div class="liver num"><div><div class="v">260.40</div><div class="k">STZ 대조군</div></div><div class="on"><div class="v">198.00</div><div class="k">BS3 (중간농도)</div></div><div><div class="v">339.60</div><div class="k">BS4 (고농도)</div></div></div>
-        <p class="src">원문 Fig 4. 고농도 BS4는 ALT 89.05, AST 110.20U/L로 다시 높아졌습니다.</p></div>
+      <div class="card"><div class="fig-title">혈청 ALT · 전체 7개 군</div><div class="fig-sub">U/L</div><div class="chart" id="c3"></div></div>
+      <div class="card"><div class="fig-title">혈청 AST · 전체 7개 군</div><div class="fig-sub">U/L (보고서 Fig 7)</div><div class="chart" id="c10"></div></div>
+      <div class="card"><div class="fig-title">혈청 인슐린 · 전체 7개 군</div><div class="fig-sub">μIU/mL (보고서 Fig 5)</div><div class="chart" id="c12"></div></div>
+      <div class="card"><div class="fig-title">간 중량 · 전체 7개 군</div><div class="fig-sub">mg (보고서 Fig 4, 시험 원자료)</div><div class="chart" id="c11"></div></div>
     </div></details>
   </div>
 </section>
 
 <!-- POINT 03 -->
-<section class="pt" id="p3">
+<section class="pt split" id="p3">
   <div class="wrap">
     <div class="ptbar"><span>POINT</span><span>03</span></div>
-    <h2>제2형 당뇨 모델에서의<br><em>당화혈색소 변화</em></h2>
+    <div class="pthead"><h2>제2형 당뇨 모델에서의<br><em>당화혈색소 변화</em></h2>
     <div class="ck" aria-hidden="true" style="margin-top:26px"></div>
-    <p class="lead">당화혈색소가 대조군 12.17%에 비해<br><b>9.20%로 낮게</b> 측정됨 (상대 비율 24.4%)</p>
+    <p class="lead">당화혈색소가 대조군 12.17%에 비해<br><b>9.20%로 낮게</b> 측정됨 (상대 비율 24.4%)</p></div>
     <div class="figbox"><div class="t">당화혈색소의 변화</div><div class="u">HbA1c (%)</div>
       <div class="lg"><span><i class="c"></i>당뇨 대조군</span><span><i></i>전용 양액 발아콩(BS2)</span><span><i class="d"></i>비교약물</span></div>
-      <div class="chart" id="k3"></div><ul class="tspec"><li>대상: db/db 마우스 (제2형 당뇨 모델)</li><li>시험군: 전용 양액 재배 발아콩 분말(BS2) 100mg/kg</li><li>기간: 56일 (53일차 측정)</li><li>오차 막대: 보고서 표의 ± 값</li></ul><div class="tsrc">※ 출처: 전북대학교 산학협력단 연구용역 보고서 Table 3, Fig 13<br>※ 동물실험 결과가 사람에게 동일하게 적용되는 것은 아닙니다.</div></div>
+      <div class="chart" id="k3"></div>
+      <ul class="tspec"><li>대상: db/db 마우스 (제2형 당뇨 모델)</li><li>시험군: 전용 양액 재배 발아콩 분말(BS2) 100mg/kg</li><li>기간: 56일</li><li>보고서 그림에서 BS2와 비교약물 모두 대조군 대비 유의 표시(*)</li></ul>
+      <div class="tsrc">※ 출처: 전북대학교 산학협력단 연구용역 보고서 Table 3, Fig 13 (오차 막대: 표의 ± 값)<br>※ 동물실험 결과가 사람에게 동일하게 적용되는 것은 아닙니다.</div></div>
     <details class="more"><summary>전체 실험군 데이터 보기</summary><div class="stack">
-      <div class="card"><div class="fig-title">53일차 HbA1c · 전체 5개 군</div><div class="fig-sub">% · 일반 양액 BS1은 11.67%</div><div class="chart" id="c4"></div></div>
+      <div class="card"><div class="fig-title">HbA1c · 시험 원본 그림</div><div class="fig-sub">NC 4.23 / DC 12.17 / BS1 11.67 / BS2 9.20 / PC 9.32 %</div><img class="orig" src="img/t2_hba1c.jpg" alt="HbA1c 원본 그래프: NC, DC, BS1, BS2, PC" width="660" height="714" loading="lazy"></div>
     </div></details>
   </div>
 </section>
 
 <!-- POINT 04 -->
-<section class="pt" id="p4">
+<section class="pt split" id="p4">
   <div class="wrap">
     <div class="ptbar"><span>POINT</span><span>04</span></div>
-    <h2>제2형 당뇨 모델에서의<br><em>공복혈당 변화</em></h2>
+    <div class="pthead"><h2>제2형 당뇨 모델에서의<br><em>공복혈당 변화</em></h2>
     <div class="ck" aria-hidden="true" style="margin-top:26px"></div>
-    <p class="lead">8주차 공복혈당이 대조군 587.0에 비해<br><b>470.3mg/dL로 낮게</b> 측정됨</p>
+    <p class="lead">8주차 공복혈당이 대조군 587.0에 비해<br><b>470.3mg/dL로 낮게</b> 측정됨</p></div>
     <div class="figbox"><div class="t">공복혈당의 변화</div><div class="u">Glucose 공복 (mg/dL)</div>
       <div class="lg"><span><i class="c"></i>당뇨 대조군</span><span><i></i>전용 양액 발아콩(BS2)</span></div>
-      <div class="chart tr" id="k4"></div><ul class="tspec"><li>대상: db/db 마우스 (제2형 당뇨 모델)</li><li>시험군: 전용 양액 재배 발아콩 분말(BS2) 100mg/kg</li><li>기간: 56일 (0주, 4주, 8주 측정)</li><li>8주차 비교약물: 469.2mg/dL · 오차 막대: 보고서 표의 ± 값</li></ul><div class="tsrc">※ 출처: 전북대학교 산학협력단 연구용역 보고서 Table 3, Fig 12<br>※ 동물실험 결과가 사람에게 동일하게 적용되는 것은 아닙니다.</div></div>
+      <div class="chart tr" id="k4"></div>
+      <ul class="tspec"><li>대상: db/db 마우스 (제2형 당뇨 모델)</li><li>시험군: 전용 양액 재배 발아콩 분말(BS2) 100mg/kg</li><li>기간: 56일 (0주, 4주, 8주)</li><li>8주차 비교약물: 469.2mg/dL</li></ul>
+      <div class="tsrc">※ 출처: 전북대학교 산학협력단 연구용역 보고서 Table 3, Fig 12 (오차 막대: 표의 ± 값)<br>※ 동물실험 결과가 사람에게 동일하게 적용되는 것은 아닙니다.</div></div>
     <details class="more"><summary>전체 실험군 데이터 보기</summary><div class="stack">
-      <div class="card"><div class="fig-title">공복혈당 추이 · 전체 5개 군</div><div class="fig-sub">mg/dL · 0주, 4주, 8주</div><div class="chart" id="c5"></div>
+      <div class="card"><div class="fig-title">주차별 혈당 · 시험 원본 그림</div><div class="fig-sub">0~8주, 전체 5개 군</div><img class="orig" src="img/t2_glu.jpg" alt="주차별 혈당 원본 그래프" width="900" height="540" loading="lazy">
         <div class="tbl-wrap" style="margin-top:12px"><table>
           <thead><tr><th>군</th><th>0주</th><th>4주</th><th>8주</th></tr></thead>
-          <tbody><tr><td>NC</td><td>130.7</td><td>124.8</td><td>154.5</td></tr><tr><td>DC</td><td>380.8</td><td>559.3</td><td>587.0</td></tr><tr><td>BS1</td><td>497.8</td><td>573.2</td><td>565.8</td></tr><tr class="hl"><td>BS2</td><td>319.2</td><td>496.8</td><td>470.3</td></tr><tr><td>PC</td><td>449.7</td><td>568.0</td><td>469.2</td></tr></tbody></table></div></div>
-      <div class="card"><div class="fig-title">OGTT 혈당 곡선 (53일차)</div><div class="fig-sub">mg/dL · 600은 측정 한계치 (원문 Table 4)</div><div class="chart" id="c6"></div>
+          <tbody><tr><td>NC</td><td>130.7±12.8</td><td>124.8±12.9</td><td>154.5±14.7</td></tr><tr><td>DC</td><td>380.8±90.3</td><td>559.3±55.4</td><td>587.0±24.8</td></tr><tr><td>BS1</td><td>497.8±54.1</td><td>573.2±30.2</td><td>565.8±65.7</td></tr><tr class="hl"><td>BS2</td><td>319.2±94.4</td><td>496.8±105.4</td><td>470.3±106.2</td></tr><tr><td>PC</td><td>449.7±80.0</td><td>568.0±31.4</td><td>469.2±85.3</td></tr></tbody></table></div></div>
+      <div class="card"><div class="fig-title">OGTT 혈당 곡선 (53일차)</div><div class="fig-sub">mg/dL · 600은 측정 한계치 (보고서 Table 4)</div><div class="chart" id="c6"></div>
         <div class="tbl-wrap" style="margin-top:12px"><table>
           <thead><tr><th>군</th><th>종합 AUC (mg·min/dL)</th></tr></thead>
-          <tbody><tr><td>NC</td><td>32,147.5</td></tr><tr><td>DC</td><td>88,725.0</td></tr><tr><td>BS1</td><td>89,475.0</td></tr><tr class="hl"><td>BS2</td><td>85,112.5</td></tr><tr><td>PC</td><td>76,347.5</td></tr></tbody></table></div></div>
+          <tbody><tr><td>NC</td><td>32,147.5±3,174.8</td></tr><tr><td>DC</td><td>88,725.0±3,123.1</td></tr><tr><td>BS1</td><td>89,475.0±566.3</td></tr><tr class="hl"><td>BS2</td><td>85,112.5±7,650.1</td></tr><tr><td>PC</td><td>76,347.5±7,980.3</td></tr></tbody></table></div></div>
     </div></details>
   </div>
 </section>
 
 <!-- POINT 05 -->
-<section class="pt" id="p5">
+<style>
+.orig{display:block;width:100%;max-width:520px;height:auto;margin:8px auto 0}
+.real{margin:26px auto 0;max-width:600px;background:#fff;border:1px solid var(--line);border-radius:24px;padding:18px;text-align:center;box-shadow:0 10px 30px -18px rgba(27,42,42,.35)}
+.real img{display:block;width:100%;height:auto;border-radius:10px}
+.real b{display:block;font-size:17px;margin-bottom:4px}.real span{display:block;font-size:13.5px;color:var(--ink2);margin-bottom:12px}
+.real small{display:block;font-size:12px;color:var(--muted);margin-top:10px;text-align:left}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:760px;margin:30px auto 0}
+.figs figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 12px}
+.figs figcaption{font-size:14.5px;font-weight:700;margin-bottom:6px}
+.figs img{display:block;width:100%;height:auto}
+.figs .wide{grid-column:1/-1;max-width:373px;width:100%;margin:0 auto}
+@media (max-width:520px){.figs{grid-template-columns:1fr}.figs figure{max-width:340px;width:100%;margin:0 auto}}
+</style>
+<section class="pt split" id="p5">
   <div class="wrap">
     <div class="ptbar"><span>POINT</span><span>05</span></div>
-    <h2>제2형 당뇨 모델에서의<br><em>식이 섭취량 변화</em></h2>
+    <div class="pthead"><h2>제2형 당뇨 모델에서의<br><em>식이·다갈·다뇨 변화</em></h2>
     <div class="ck" aria-hidden="true" style="margin-top:26px"></div>
-    <p class="lead">8주 평균 식이 섭취량이 대조군 5.79g에 비해<br><b>5.03g으로 낮게</b> 측정됨</p>
-    <div class="figbox"><div class="t">일일 식이 섭취량의 변화</div><div class="u">Food intake (g/일)</div>
+    <p class="lead">8주 평균 식이 섭취량이 대조군 5.79g에 비해<br><b>5.03g으로 낮게</b> 측정됨</p></div>
+    <div class="figbox"><div class="t">일일 식이 섭취량의 변화</div><div class="u">Food intake (g/mouse/day)</div>
       <div class="lg"><span><i class="c"></i>당뇨 대조군</span><span><i></i>전용 양액 발아콩(BS2)</span></div>
-      <div class="chart tr" id="k5"></div><ul class="tspec"><li>대상: db/db 마우스 (제2형 당뇨 모델)</li><li>시험군: 전용 양액 재배 발아콩 분말(BS2) 100mg/kg</li><li>기간: 56일 (8주)</li><li>8주 평균: 정상군 2.87g / 비교약물 5.94g</li></ul><div class="tsrc">※ 출처: 전북대학교 산학협력단 연구용역 보고서 Table 1, Fig 8<br>※ 동물실험 결과가 사람에게 동일하게 적용되는 것은 아닙니다.</div></div>
-    <div class="ph" style="min-height:200px;margin:26px auto 0;max-width:560px"><strong>원문 Fig 9 · Fig 10 사진 자리</strong>급수병 잔여 수분량 · 케이지 톱밥 상태 비교<br>(다갈·다뇨 관찰 사진, 원본 수령 후 삽입)</div>
+      <div class="chart tr" id="k5"></div>
+      <ul class="tspec"><li>대상: db/db 마우스 (제2형 당뇨 모델)</li><li>시험군: 전용 양액 재배 발아콩 분말(BS2) 100mg/kg</li><li>기간: 56일 (8주)</li><li>8주 평균: 정상군 2.87g / 비교약물 5.94g</li></ul>
+      <div class="tsrc">※ 출처: 전북대학교 산학협력단 연구용역 보고서 Table 1, Fig 8<br>※ 동물실험 결과가 사람에게 동일하게 적용되는 것은 아닙니다.</div></div>
+    <div class="reals"><div class="real"><b>급수병 잔여 수분량 비교</b><span>붉은 선이 남은 물의 높이입니다. 대조군(DC)이 가장 낮고, BS2는 정상군(NC)에 가깝습니다.</span>
+      <img src="img/bottles.jpg" alt="NC, DC, BS1, BS2, PC 군의 급수병 사진. 붉은 선으로 남은 물 높이를 표시" width="1000" height="711" loading="lazy"><small>※ 시험 사진 원본 (보고서 Fig 9) · 일정 시간 동안 같은 양을 급수한 뒤 비교</small></div>
+    <div class="real"><b>케이지 톱밥 상태 비교</b><span>대조군(DC)은 톱밥이 넓게 젖고 변색됐으며, BS2는 젖은 정도가 덜합니다.</span>
+      <img src="img/cages.jpg" alt="NC, DC, BS1, BS2, PC 군의 케이지 톱밥 사진" width="1400" height="485" loading="lazy"><small>※ 시험 사진 원본 (보고서 Fig 10)</small></div></div>
     <details class="more"><summary>전체 실험군 데이터 보기</summary><div class="stack">
-      <div class="card"><div class="fig-title">일일 식이 섭취량 (8주 평균) · 전체 5개 군</div><div class="fig-sub">g/일</div><div class="chart" id="c7"></div></div>
-      <div class="card"><div class="fig-title">체중 변화</div><div class="fig-sub">g · 0일~56일 (원문 Table 2, Fig 11)</div><div class="chart" id="c8"></div>
-        <p class="src">대조군과 BS1은 42일차 이후 체중이 줄었고, BS2와 비교약물 투여군은 56일까지 증가했습니다. 보고서는 이를 이화작용 진입 여부의 차이로 해석합니다(체중 변화 기반 해석).</p></div>
+      <div class="card"><div class="fig-title">주차별 식이 섭취량 · 시험 원본 그림</div><div class="fig-sub">8주 평균: NC 2.87 / DC 5.79 / BS1 5.79 / BS2 5.03 / PC 5.94 g</div><img class="orig" src="img/t2_food.jpg" alt="주차별 식이 섭취량 원본 그래프" width="900" height="511" loading="lazy"></div>
+      <div class="card"><div class="fig-title">체중 변화 · 시험 원본 그림</div><div class="fig-sub">0~56일, 전체 5개 군 (보고서 Table 2, Fig 11)</div><img class="orig" src="img/t2_bw.jpg" alt="체중 변화 원본 그래프" width="900" height="530" loading="lazy">
+        <div class="chart" id="c8" style="margin-top:14px"></div>
+        <p class="src">대조군과 BS1은 42일차 이후 체중이 줄었고, BS2와 비교약물 투여군은 56일까지 증가했습니다. 보고서는 이를 이화작용 진입 여부의 차이로 해석합니다.</p></div>
     </div></details>
+  </div>
+</section>
+
+<!-- POINT 06 -->
+<section class="pt" id="p6">
+  <div class="wrap">
+    <div class="ptbar"><span>POINT</span><span>06</span></div>
+    <h2>제2형 당뇨 모델에서의<br><em>혈청 인슐린과 장기 지표</em></h2>
+    <div class="ck" aria-hidden="true" style="margin-top:26px"></div>
+    <p class="lead">BS2 투여군에서 간·신장 중량과 혈청 AST·ALT에<br><b>심각한 조직 손상의 징후가 관찰되지 않음</b></p>
+    <div class="figs">
+      <figure><figcaption>혈청 인슐린</figcaption><img src="img/t2_ins.jpg" alt="혈청 인슐린 원본 그래프" width="700" height="619" loading="lazy"></figure>
+      <figure><figcaption>혈청 ALT</figcaption><img src="img/t2_alt.jpg" alt="혈청 ALT 원본 그래프" width="700" height="670" loading="lazy"></figure>
+      <figure><figcaption>혈청 AST</figcaption><img src="img/t2_ast.jpg" alt="혈청 AST 원본 그래프" width="684" height="624" loading="lazy"></figure>
+      <figure><figcaption>간 중량</figcaption><img src="img/t2_liver.jpg" alt="간 중량 원본 그래프" width="699" height="690" loading="lazy"></figure>
+      <figure class="wide"><figcaption>신장 중량</figcaption><img src="img/t2_kidney.jpg" alt="신장 중량 원본 그래프" width="669" height="645" loading="lazy"></figure>
+    </div>
+    <p class="fn">* 출처: 전북대학교 산학협력단 연구용역 보고서 Fig 14~18 (시험 원본 그림) / 대상: db/db 마우스 56일<br>그림의 * 표시는 대조군(DC) 대비 유의성 표기입니다. NC 정상, DC 당뇨 대조, BS1 일반 양액, BS2 전용 양액, PC 비교약물<br>※ 동물실험 결과가 사람에게 동일하게 적용되는 것은 아닙니다.</p>
   </div>
 </section>
 
@@ -368,9 +459,9 @@ details.more .stack{display:grid;gap:16px;margin-top:20px}
     <h2>지표가 좋았던 구간과 그렇지 않았던 구간을 함께 보여드립니다</h2>
     <p class="lead">같은 발아콩이라도 양액 조건에 따라 결과가 갈렸습니다. 고농도 조건의 불리한 결과도 그대로 싣습니다.</p>
     <div class="cmp">
-      <div class="card"><h3>일반 양액 · BS1</h3><ul><li>STZ 18일차 혈당 561.8 (대조군 522.6)</li><li>db/db HbA1c 11.67% (대조군 12.17%)</li><li>두 모델 모두 대조군과 큰 차이 없음</li></ul></div>
+      <div class="card"><h3>일반 양액 · BS1</h3><ul><li>STZ 18일차 혈당 561.8 (대조군 522.6)</li><li>STZ ALT 81.28U/L (대조군 147.14)</li><li>db/db HbA1c 11.67% (대조군 12.17%)</li><li>두 모델 모두 대조군과 큰 차이 없음</li></ul></div>
       <div class="card on"><h3>전용 양액 · BS2, BS3</h3><ul><li>STZ 혈당 434.8, 351.8</li><li>STZ ALT 48.25, 54.14U/L</li><li>db/db HbA1c 9.20% (BS2)</li><li>db/db 간·신장 중량, AST/ALT에서 심각한 조직 손상 징후 미관찰 (BS2)</li></ul></div>
-      <div class="card"><h3>전용 양액 고농도 · BS4</h3><ul><li>STZ 혈당 574.4로 상승</li><li>ALT 89.05, AST 110.20U/L</li><li>간 중량 339.60mg으로 증가</li><li>적정 용량 구간 설정의 근거</li></ul></div>
+      <div class="card"><h3>전용 양액 고농도 · BS4</h3><ul><li>STZ 혈당 574.4로 상승</li><li>ALT 89.05, AST 110.20U/L</li><li>OGTT 120분 혈당 567.4 (대조군 538.6)</li><li>적정 용량 구간 설정의 근거</li></ul></div>
     </div>
     <p class="src" style="margin-top:18px;max-width:80ch">보고서는 BS1과 전용 양액군의 차이를 근거로, 발아 중 양액 성분이 유기 화합물로 전환되며 만들어진 복합체가 지표 변화와 관련된다고 해석합니다. 복합체 자체를 직접 측정한 자료는 아니며, 작용 기전은 보고서의 해석입니다.</p>
   </div>
@@ -389,7 +480,7 @@ details.more .stack{display:grid;gap:16px;margin-top:20px}
     <h2 style="text-align:center">자주 하는 질문</h2>
     <div class="faq">
       <div><h3>사람을 대상으로 한 시험인가요?</h3><p>아닙니다. 이 자료의 모든 수치는 마우스를 대상으로 한 동물실험(전임상) 결과입니다.</p></div>
-      <div><h3>어떤 용량으로 투여했나요?</h3><p>제2형 모델에서는 전용 양액 재배 발아콩 분말(BS2)을 100mg/kg으로 투여했습니다. 제1형 모델의 군별 용량은 최종 보고서 확인 후 기입합니다.</p></div>
+      <div><h3>어떤 용량으로 투여했나요?</h3><p>제2형 모델에서는 전용 양액 재배 발아콩 분말(BS2)을 100mg/kg으로 투여했습니다. 제1형 모델의 비교약물은 Empagliflozin 10mg/kg이며, 발아콩 군은 일반 양액(BS1)과 전용 양액 저·중·고농도(BS2~BS4)로 나누어 비교했습니다.</p></div>
       <div><h3>일반 발아콩과는 무엇이 다른가요?</h3><p>일반 양액으로 재배한 발아콩(BS1)은 두 모델 모두에서 대조군과 큰 차이가 없었습니다. 차이는 전용 양액으로 재배한 군에서 나타났습니다.</p></div>
       <div><h3>농도가 높을수록 결과가 좋았나요?</h3><p>아닙니다. 고농도 조건(BS4)에서는 혈당과 간 수치가 오히려 높게 측정됐습니다. 그래서 적정 용량 구간을 정해 표준화합니다.</p></div>
       <div><h3>보고서 원문을 받아 볼 수 있나요?</h3><p>전북대학교 산학협력단 연구용역 보고서 전문을 요청하시면 보내 드립니다.</p></div>
@@ -436,9 +527,9 @@ details.more .stack{display:grid;gap:16px;margin-top:20px}
 <section id="product">
   <div class="wrap">
     <div class="eyebrow">섭취 안내</div>
-    <h2>톡 뜯어 물에 타면 끝</h2>
+    <h2>제품 안내</h2>
     <p class="lead">출시 예정 제품의 형태입니다. 섭취 방법과 표시 사항은 품목 보고 내용에 맞춰 확정합니다.</p>
-    <figure class="shot" style="margin-top:30px"><img src="img/pour.jpg" alt="스틱 분말을 물컵에 붓는 모습" width="1280" height="720" loading="lazy"><figcaption>AI 생성 예시 이미지 · 실제 제품 사진으로 교체 예정</figcaption></figure>
+    <figure class="shot" style="margin-top:30px"><img src="img/pour.jpg" alt="스틱 분말을 물컵에 붓는 모습" width="1280" height="720" loading="lazy"><figcaption>AI</figcaption></figure>
     <div class="spec">
       <div class="card"><div class="fig-title" style="margin-bottom:12px">제품 정보</div>
         <dl><dt>형태</dt><dd>분말 스틱, 1포 2g</dd><dt>주원료</dt><dd>전용 양액 재배 발아콩</dd><dt>제품명</dt><dd class="tbd">확정 후 기입</dd><dt>구성·섭취 방법</dt><dd class="tbd">품목 보고 내용 확정 후 기입</dd><dt>제조원</dt><dd class="tbd">확정 후 기입</dd></dl></div>
@@ -454,21 +545,83 @@ details.more .stack{display:grid;gap:16px;margin-top:20px}
       <li>본 자료의 모든 수치는 마우스 동물실험(전임상) 결과이며, 사람 대상 임상시험 결과가 아닙니다.</li>
       <li>본 제품은 의약품이 아니며, 질병의 예방이나 치료를 위한 것이 아닙니다.</li>
       <li>기전에 대한 설명은 연구용역 보고서의 해석이며 직접 측정한 결과와 구분됩니다.</li>
-      <li>이 페이지는 시안입니다. n수, 통계 유의성, 일부 수치는 수정된 최종 보고서를 받은 뒤 확정합니다.</li>
+      <li>수치와 시험 사진은 2026. 11. 25. 최종 보고서, 시험 원자료, 시험 결과 발표 자료 기준입니다.</li><li>"AI" 표시가 있는 사진은 분위기 예시이며 실제 제품·시설 사진이 아닙니다.</li>
     </ul>
     <div class="foot"><span>원천 자료: 전북대학교 산학협력단 · LED농생명융합기술연구센터 · 약품분석학실험실</span><span>(주)건강할권리</span></div>
   </div>
 </footer>
 
+
+<style>
+/* 화면 크기별 글자·배치 다듬기 */
+.nav{background:rgba(255,255,255,.96)}
+.nav .wrap{gap:6px}
+.nav a{background:#e8f4f0;border:1px solid #cfe3dc;color:var(--navy)}
+.nav a:hover{background:#d3ebe4;border-color:var(--accent);color:var(--accent)}
+.tsrc,.src,.fn,.real small,.draft{font-size:12.5px}
+.pthead{min-width:0}
+.reals{display:contents}
+@media (max-width:1023px){.orig{max-width:none}}
+@media (min-width:1024px){
+  body{font-size:17.5px}
+  .wrap{max-width:1120px;padding:0 32px}
+  .hero .wrap{max-width:1200px}
+  section{padding:96px 0}
+  h2{font-size:38px}
+  .lead{font-size:18.5px}
+  .eyebrow{font-size:14px}
+  .nav a{font-size:15.5px;padding:9px 15px}
+  .mbtn{font-size:16px;padding:10px 18px}
+  .chips span{font-size:15px}
+  .pt{padding-top:56px;padding-bottom:92px}
+  .ptbar{font-size:16.5px;margin-bottom:56px}
+  .pt.split>.wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:60px;align-items:center}
+  .pt.split .ptbar,.pt.split details.more,.pt.split .reals{grid-column:1/-1}
+  .pt.split .pthead{text-align:left}
+  .pt.split .pthead h2{font-size:42px;line-height:1.3}
+  .pt.split .pthead .ck{margin-left:0;margin-top:30px!important}
+  .pt.split .pthead .lead{margin:0;font-size:21px;line-height:1.65}
+  .pt.split .figbox{margin:0;max-width:none;padding:32px 30px 26px}
+  .pt .lead{font-size:20px}
+  .figbox .t{font-size:21px}.figbox .u{font-size:15.5px}
+  .figbox .lg{font-size:14.5px}
+  .tspec{font-size:15.5px;max-width:none}
+  .tsrc{font-size:13.5px;max-width:none}
+  .src,.fn,.real small{font-size:13.5px}
+  .reals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:36px;align-items:start}
+  .reals .real{margin:0;max-width:none}
+  .real b{font-size:19px}.real span{font-size:15px}
+  details.more{margin-top:36px}
+  details.more>summary{font-size:15.5px;max-width:340px;padding:13px 22px}
+  details.more .stack{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+  details.more .stack>.card:last-child:nth-child(odd){grid-column:1/-1}
+  .fig-title{font-size:16.5px}.fig-sub{font-size:13.5px}
+  table{font-size:15px}
+  .figs{max-width:none;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;margin-top:40px}
+  .figs figure,.figs .wide{grid-column:span 2;max-width:none;margin:0}
+  .figs figure:nth-child(4){grid-column:2/span 2}
+  .figs figcaption{font-size:16.5px}
+  .models dl{font-size:15.5px}.models h3{font-size:21px}.models .tag{font-size:13px}
+  .cmp h3{font-size:19px}.cmp ul{font-size:16px}
+  .faq{max-width:860px}.faq h3{font-size:19px}.faq p{font-size:16.5px}
+  .gl{max-width:860px}.gl-h b{font-size:30px}.gl-h span{font-size:14px}.gl-i h3{font-size:18.5px}.gl-i p{font-size:16.5px}
+  .hex{max-width:540px}
+  .band span{font-size:18px}
+  .notice{font-size:15.5px}
+  .spec dl{font-size:16px}
+  .nav .wrap{gap:8px}
+}
+</style>
 <script>
 (function(){
 const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
-const C={ink2:css('--ink2'),norm:css('--s-norm'),ctrl:css('--s-ctrl'),gen:css('--s-gen'),on:css('--accent'),high:css('--s-high'),drug:css('--s-drug'),ink:css('--ink'),muted:css('--muted'),line:css('--line')};
+const C={on2:'#5bb8a6',ink2:css('--ink2'),norm:css('--s-norm'),ctrl:css('--s-ctrl'),gen:css('--s-gen'),on:css('--accent'),high:css('--s-high'),drug:css('--s-drug'),ink:css('--ink'),muted:css('--muted'),line:css('--line')};
 const NS='http://www.w3.org/2000/svg';
 const el=(t,a,txt)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;return e};
 const fmt=(v,d)=>v.toLocaleString('ko-KR',d==null?{maximumFractionDigits:2}:{minimumFractionDigits:d,maximumFractionDigits:d});
 const tip=document.getElementById('tip');
 function bindTip(svg){
+  if(innerWidth>=1024)svg.querySelectorAll('text').forEach(t=>{const f=+t.getAttribute('font-size');if(f)t.setAttribute('font-size',f+1.5)});
   svg.addEventListener('pointermove',e=>{const t=e.target.closest('[data-tip]');if(!t){tip.style.opacity=0;return}
     tip.textContent=t.dataset.tip;tip.style.opacity=1;
     const w=tip.offsetWidth;let x=e.clientX+12;if(x+w>innerWidth-8)x=e.clientX-w-12;tip.style.left=Math.max(8,x)+'px';tip.style.top=(e.clientY-36)+'px'});
@@ -481,7 +634,7 @@ function axis(svg,W,H,m,max,ticks){
 }
 function bars(id,o){
   const host=document.getElementById(id),W=Math.max(260,host.clientWidth),H=Math.min(300,Math.max(220,W*.6));
-  const m={l:38,r:6,t:22,b:42},ph=H-m.t-m.b,pw=W-m.l-m.r,n=o.data.length,band=pw/n,bw=Math.min(46,band*.62);
+  const m={l:o.max>=10000?48:38,r:6,t:22,b:42},ph=H-m.t-m.b,pw=W-m.l-m.r,n=o.data.length,band=pw/n,bw=Math.min(46,band*.62);
   const svg=el('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':o.label});
   if(o.band){const y1=m.t+ph*(1-o.band[1]/o.max),y0=m.t+ph*(1-o.band[0]/o.max);svg.append(el('rect',{x:m.l,y:y1,width:pw,height:y0-y1,fill:C.on,opacity:.1}))}
   axis(svg,W,H,m,o.max,o.ticks);
@@ -490,7 +643,7 @@ function bars(id,o){
     g.append(el('rect',{x:cx-band/2,y:m.t,width:band,height:ph,fill:'transparent'}));
     g.append(el('path',{d:`M${x},${y+h}V${y+r}Q${x},${y} ${x+r},${y}H${x+bw-r}Q${x+bw},${y} ${x+bw},${y+r}V${y+h}Z`,fill:C[d.c]}));
     svg.append(g);
-    svg.append(el('text',{x:cx,y:y-6,'text-anchor':'middle','font-size':W<380?10.5:12,'font-weight':d.c==='on'?700:500,fill:C.ink},fmt(d.v,o.dec)));
+    svg.append(el('text',{x:cx,y:y-6,'text-anchor':'middle','font-size':(W<380||o.data.length>6&&W<520)?(o.dec===0?9.5:10):12,'font-weight':d.c==='on'?700:500,fill:C.ink},fmt(d.v,o.dec)));
     svg.append(el('text',{x:cx,y:H-m.b+16,'text-anchor':'middle','font-size':12,'font-weight':600,fill:C.ink},d.k));
     svg.append(el('text',{x:cx,y:H-m.b+31,'text-anchor':'middle','font-size':10.5,fill:C.muted},d.s||''))});
   svg.append(el('line',{x1:m.l,x2:W-m.r,y1:m.t+ph,y2:m.t+ph,stroke:C.muted,'stroke-width':1}));
@@ -551,25 +704,29 @@ function trend(id,o){
   host.replaceChildren(svg);bindTip(svg);
 }
 const D=(k,s,c,v)=>({k,s,c,v,full:k+' '+s});
-const T1=[['STZ','대조','ctrl','STZ 대조군'],['BS1','일반','gen','BS1 일반 양액'],['BS2','전용 저','on','BS2 전용 양액 저농도'],['BS3','전용 중','on','BS3 전용 양액 중간농도'],['BS4','전용 고','high','BS4 전용 양액 고농도'],['약물','비교','drug','비교약물 Empagliflozin']];
-const pick=(keys,vals)=>keys.map((k,i)=>{const t=T1.find(x=>x[0]===k)||k;return Array.isArray(t)?{k:t[0],s:t[1],c:t[2],full:t[3],v:vals[i]}:t});
+const G1=[['정상','Blank','norm','정상 마우스(Blank)'],['STZ','대조','ctrl','STZ 대조군'],['BS1','일반','gen','BS1 일반 양액'],['BS2','전용 저','on','BS2 전용 양액 저농도'],['BS3','전용 중','on','BS3 전용 양액 중간농도'],['BS4','전용 고','high','BS4 전용 양액 고농도'],['약물','비교','drug','비교약물 Empagliflozin']];
+const A1=v=>G1.map((t,i)=>({k:t[0],s:t[1],c:t[2],full:t[3],v:v[i]}));
+const S1=rows=>[['정상','norm'],['STZ','ctrl'],['BS1','gen','5 4'],['BS2','on2'],['BS3','on'],['BS4','high','2 3'],['약물','drug']].map((t,i)=>({k:t[0],c:t[1],dash:t[2],v:rows[i]}));
 const T2=(vals)=>[['NC','정상','norm','NC 정상 대조군'],['DC','대조','ctrl','DC 당뇨 대조군'],['BS1','일반','gen','BS1 일반 양액'],['BS2','전용','on','BS2 전용 양액'],['PC','비교약물','drug','PC 비교약물']].map((t,i)=>({k:t[0],s:t[1],c:t[2],full:t[3],v:vals[i]}));
 const S2=(rows)=>[['NC','norm'],['DC','ctrl'],['BS1','gen','5 4'],['BS2','on'],['PC','drug']].map((t,i)=>({k:t[0],c:t[1],dash:t[2],v:rows[i]}));
+const E=(d,sd)=>Object.assign(d,{sd});
 function draw(){
-  pair('k1',{label:'STZ 모델 18일차 혈당 비교',unit:'mg/dL',dec:1,max:600,ticks:[0,200,400,600],data:[D('STZ 대조군','시험물질 미투여','ctrl',522.6),D('BS2','전용 양액 저농도','on',434.8),D('BS3','전용 양액 중간농도','on',351.8)]});
-  pair('k2',{label:'STZ 모델 혈청 ALT 비교',unit:'U/L',dec:2,max:160,ticks:[0,50,100,150],band:[25,60],data:[D('STZ 대조군','시험물질 미투여','ctrl',147.14),D('BS2','전용 양액 저농도','on',48.25),D('BS3','전용 양액 중간농도','on',54.14)]});
-  pair('k3',{label:'db/db 모델 HbA1c 비교',unit:'%',dec:2,max:14,ticks:[0,4,8,12],data:[Object.assign(D('당뇨 대조군','시험물질 미투여','ctrl',12.17),{sd:.54}),Object.assign(D('BS2','전용 양액 발아콩','on',9.20),{sd:1.31}),Object.assign(D('비교약물','합성 항당뇨 약물','drug',9.32),{sd:1.49})]});
+  trend('k1',{label:'STZ 모델 혈당 추이',unit:'mg/dL',dec:1,min:100,max:650,ticks:[100,200,300,400,500,600],x:['3일','5일','8일','10일','12일','15일','18일'],series:[{k:'STZ 대조군',c:'ctrl',up:1,v:[260.4,362.2,435,564,554.2,547.8,522.6]},{k:'BS2',c:'on2',up:1,v:[244,338.4,378.4,457.8,461.8,460.2,434.8]},{k:'BS3',c:'on',v:[198,251,319.4,328.6,368.4,408.2,351.8]}]});
+  pair('k2',{label:'STZ 모델 혈청 ALT 비교',unit:'U/L',dec:2,max:170,ticks:[0,50,100,150],band:[25,60],data:[E(D('STZ 대조군','시험물질 미투여','ctrl',147.14),10.02),E(D('BS2','전용 양액 저농도','on',48.25),5.71),E(D('BS3','전용 양액 중간농도','on',54.14),15.61)]});
+  pair('k3',{label:'db/db 모델 HbA1c 비교',unit:'%',dec:2,max:14,ticks:[0,4,8,12],data:[E(D('당뇨 대조군','시험물질 미투여','ctrl',12.17),.54),E(D('BS2','전용 양액 발아콩','on',9.20),1.31),E(D('비교약물','합성 항당뇨 약물','drug',9.32),1.49)]});
   trend('k4',{label:'db/db 모델 공복혈당 추이',unit:'mg/dL',dec:1,min:200,max:700,ticks:[200,300,400,500,600,700],x:['0주','4주','8주'],series:[{k:'당뇨 대조군',c:'ctrl',up:1,v:[380.8,559.3,587.0],sd:[90.3,55.4,24.8]},{k:'전용 양액 발아콩(BS2)',c:'on',v:[319.2,496.8,470.3],sd:[94.4,105.4,106.2]}]});
   trend('k5',{label:'db/db 모델 식이 섭취량 추이',unit:'g/일',dec:2,all:1,min:3,max:7,ticks:[3,4,5,6,7],x:['1주','4주','8주'],series:[{k:'당뇨 대조군',c:'ctrl',up:1,v:[4.71,5.85,5.67]},{k:'전용 양액 발아콩(BS2)',c:'on',v:[4.21,5.34,4.63]}]});
-  bars('c1',{dec:1,label:'STZ 모델 18일차 혈당',unit:'mg/dL',max:650,ticks:[0,200,400,600],data:pick(['STZ','BS1','BS2','BS3','BS4','약물'],[522.6,561.8,434.8,351.8,574.4,196.4])});
-  bars('c2',{dec:1,label:'STZ 모델 OGTT 120분 혈당',unit:'mg/dL',max:650,ticks:[0,200,400,600],data:pick(['STZ','BS1','BS2','BS3'],[538.6,539.2,441.0,416.3])});
-  bars('c3',{dec:2,label:'STZ 모델 혈청 ALT',unit:'U/L',max:170,ticks:[0,50,100,150],band:[25,60],data:[{k:'정상',s:'Blank',c:'norm',full:'정상 마우스',v:25.62},...pick(['STZ','BS2','BS3','BS4','약물'],[147.14,48.25,54.14,89.05,45.17])]});
-  bars('c4',{dec:2,label:'db/db 모델 53일차 당화혈색소',unit:'%',max:14,ticks:[0,4,8,12],data:T2([4.23,12.17,11.67,9.20,9.32])});
-  lines('c5',{dec:1,label:'db/db 모델 공복혈당 추이',unit:'mg/dL',min:0,max:650,ticks:[0,200,400,600],x:['0주','4주','8주'],series:S2([[130.7,124.8,154.5],[380.8,559.3,587.0],[497.8,573.2,565.8],[319.2,496.8,470.3],[449.7,568.0,469.2]])});
+  bars('c1',{dec:1,label:'STZ 모델 18일차 혈당',unit:'mg/dL',max:650,ticks:[0,200,400,600],data:A1([158.67,522.6,561.8,434.8,351.8,574.4,196.4])});
+  lines('c2',{dec:1,label:'STZ 모델 OGTT 혈당 곡선',unit:'mg/dL',min:0,max:650,ticks:[0,200,400,600],x:['0분','30분','60분','90분','120분'],series:S1([[174.2,255.6,222,218,209],[547.8,600,591.6,591.4,538.6],[432.2,600,585.4,561.8,539.2],[460.2,582.4,530.8,522.2,441],[379.33,546.33,512.67,503.67,416.33],[547.6,600,584.4,592.8,567.4],[267.6,423.6,324.8,310,270.8]])});
+  bars('c9',{dec:0,label:'STZ 모델 OGTT AUC',unit:'',max:80000,ticks:[0,20000,40000,60000,80000],data:A1([26616,69786,66987,62580,58815,70041,39828])});
+  bars('c3',{dec:2,label:'STZ 모델 혈청 ALT',unit:'U/L',max:170,ticks:[0,50,100,150],band:[25,60],data:A1([25.62,147.14,81.28,48.25,54.14,89.05,45.17])});
+  bars('c10',{dec:2,label:'STZ 모델 혈청 AST',unit:'U/L',max:220,ticks:[0,50,100,150,200],data:A1([19.59,195.85,142.51,63.31,46.07,110.2,62.99])});
+  bars('c12',{dec:2,label:'STZ 모델 혈청 인슐린',unit:'μIU/mL',max:.4,ticks:[0,.1,.2,.3,.4],data:A1([.33,.11,.14,.18,.21,.14,.26])});
+  bars('c11',{dec:0,label:'STZ 모델 간 중량',unit:'mg',max:2400,ticks:[0,500,1000,1500,2000],data:A1([1498,2033,1633,1827,1974,1781,1767])});
   lines('c6',{dec:1,label:'db/db 모델 OGTT 혈당 곡선',unit:'mg/dL',min:0,max:650,ticks:[0,200,400,600],x:['0분','30분','60분','90분','120분'],series:S2([[182.3,233.7,211.3,210.8,204.2],[575,580,600,600,600],[598.3,600,600,583.3,600],[515.7,560.5,600,562.7,551.7],[559.3,583.5,527.8,432.0,332.5]])});
-  bars('c7',{dec:2,label:'db/db 모델 일일 식이 섭취량',unit:'g/일',max:7,ticks:[0,2,4,6],data:T2([2.87,5.79,5.79,5.03,5.94])});
   lines('c8',{dec:2,label:'db/db 모델 체중 변화',unit:'g',min:15,max:50,ticks:[20,30,40,50],x:['0일','14일','28일','42일','56일'],series:S2([[20.00,22.95,24.21,24.94,26.02],[29.84,34.87,37.17,38.50,36.77],[29.99,33.29,35.22,36.13,35.44],[29.54,35.35,40.45,42.60,43.98],[27.74,34.73,40.21,44.65,46.24]])});
 }
+(function(){const R=document.documentElement,b=document.getElementById('mbtn'),d=document.getElementById('drawer');const set=o=>{R.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);d.setAttribute('aria-hidden',!o);if(o)document.getElementById('dclose').focus();else b.focus({preventScroll:true})};b.addEventListener('click',()=>set(!R.classList.contains('menu-open')));document.getElementById('dim').addEventListener('click',()=>set(false));document.getElementById('dclose').addEventListener('click',()=>set(false));d.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});addEventListener('keydown',e=>{if(e.key==='Escape'&&R.classList.contains('menu-open'))set(false)})})();
 draw();if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}}),{threshold:.35});document.querySelectorAll('.chart,.hex').forEach(c=>io.observe(c))}document.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',draw));let w=innerWidth,t;addEventListener('resize',()=>{if(innerWidth===w)return;w=innerWidth;clearTimeout(t);t=setTimeout(draw,120)});
 })();
 </script>
