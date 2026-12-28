@@ -24,7 +24,22 @@ h2{font-size:18px;margin:0 0 10px;letter-spacing:-.02em}
 table{width:100%;border-collapse:collapse;font-size:13.5px;border-top:2px solid #17201b}th,td{padding:10px;border-bottom:1px solid #e3e8e2;text-align:left;vertical-align:top}th{width:32%;background:#f4f6f3}
 .packs li,.rel li{margin:4px 0}.rel{columns:2;padding-left:18px}
 footer{font-size:12px;color:#6b766f;padding:20px 0 40px}
-@media(max-width:720px){.hero{grid-template-columns:1fr}h1{font-size:21px}.rel{columns:1}}</style></head><body>
+@media(max-width:720px){.hero{grid-template-columns:1fr}h1{font-size:21px}.rel{columns:1}}</style><!-- GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3871PE7WBM"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-3871PE7WBM');
+(function(){function prod(){var n=null,nm='';var m=location.pathname.match(/\/p\/(\d+)\.html/)||location.hash.match(/^#p(\d+)/);if(m)n=+m[1];try{if(n&&typeof DATA!=='undefined'){var p=DATA.find(function(x){return x.n===n});if(p)nm=p.name;}else if(n){var h=document.querySelector('h1');if(h)nm=h.innerText.trim();}}catch(e){}return n?{product_no:n,product_name:nm}:{};}
+function ev(name,x){var o=prod();if(x)for(var k in x)o[k]=x[k];try{gtag('event',name,o);}catch(e){}}
+document.addEventListener('click',function(e){var t=e.target;if(!t||!t.closest)return;var a=t.closest('a[href]');var h=a?a.href:'';
+if(/gcoop\.com\/kr\/nonMemberOrder|vcshop\.gcoop\.com/.test(h)){ev('linkorder_click',{button_text:(a.innerText||'').trim().slice(0,40)});return;}
+if(/pf\.kakao\.com/.test(h)){ev('kakao_click');return;}
+if(/smartstore\.naver\.com|naver\.me/.test(h)){ev('smartstore_click');return;}
+if(/blog\.naver\.com|cafe\.naver\.com/.test(h)){ev('naver_blog_click',{link_url:h});return;}
+if(t.closest('[data-cart]')){ev('cart_add_click');return;}
+if(t.closest('[data-copylink]')){ev('copy_link_click');return;}
+if(t.closest('[data-share],[data-shopshare]')){ev('share_click');return;}
+if(t.closest('[data-yt]')){ev('youtube_play',{video:t.closest('[data-yt]').dataset.yt});}},true);
+document.addEventListener('play',function(e){if(e.target&&e.target.tagName==='VIDEO'){ev('video_play',{video:(e.target.currentSrc||e.target.src||'').split('/').pop()});}},true);})();</script>
+</head><body>
 <header><div class="wrap"><a class="logo" href="../"><i>G</i>지쿱 파트너스 <em>영샵</em></a><a class="allbtn" href="../">전체 제품 보기</a></div></header>
 <main class="wrap"><nav class="crumb"><a href="../">홈</a> › 하라힐즈 › 하라힐즈 오가닉 퓨어 시카카이 (10개입)</nav>
 <section class="card hero"><img src="../images/69.jpg" alt="하라힐즈 오가닉 퓨어 시카카이 (10개입)" width="500" height="500">
