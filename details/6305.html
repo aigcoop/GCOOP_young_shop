@@ -29,25 +29,96 @@
                     .product_info-table li>div:last-child{display:table-cell;background-color:#fff;vertical-align:middle}
                     iframe{width:100%;height:100%;}
                 </style><style>html,body{margin:0;padding:0;background:#fff;overflow:hidden}#wrap,#view-box,.outer,.view-detail-box,.tab-detail-box{margin:0!important;padding:0!important;border:0!important;width:100%!important;min-height:0!important}.tab-view-box{display:block!important}img{max-width:100%;height:auto}.btn-expand,.btn-expand+br{display:none!important}iframe.yt{display:block;width:100%!important;aspect-ratio:16/9;height:auto!important;border:0;margin:10px 0}</style></head><body id="body"><div id="wrap"><div id="view-box"><div class="outer"><div class="view-detail-box"><div class="tab-detail-box"><div class="tab-view-box on">
-                    
-                    <div class="product_detail">
+                                                    <div>
+                                <!-- 제품상세보기 이미지는 새창으로 열린다-->
+                                <a href="https://vcshop.gcoop.com/Imgpop?seq_pd=6305" class="btn-expand btn-expand2" xxtarget="_blank">
+                                    <i class="fal fa-search-plus"></i>
+                                    <span class="col_w">&nbsp;클릭하시면 상세페이지 확대가 가능합니다.</span>
+                                </a>
+                            </div>
+                                                <br>
+                        <!--//<i class="fal fa-search-plus"></i>-->
                         
-                                                <div class="pdt_detail_img" align='center' style="padding:10px;"><br><br><br></div>
-                    </div>
-                    <div class="pdt_detail_img">
-                                                <style type="text/css">@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap');
-        @media (min-width: 1024px) {
-            body, div, h1, h2, h3, h4, h5, h6, ul, ol, li, dl, dt, dd, p, form, fieldset, input, table, tr, th, td, button, textarea {margin: 0;padding: 0;}
+                        
+                        
+                        <div align='center'>
+                                                                                                            </div>
+                                                <style type="text/css">@media (max-width:480px) {
+            .Product_detail_page {
+                font-size: 10px !important;
+            }
+
+            .Product_detail_page .key_box {
+                font-size: 10px;
+            }
+
+            .Product_detail_page .hashtag_box {
+                font-size: 10px;
+            }
+
+            .point05 .content .txt_group .Box .round {
+                display: inline-block;
+                vertical-align: middle;
+                width: 50px;
+                height: 50px;
+                background-color: #e76000;
+                -webkit-border-radius: 50%;
+                -moz-border-radius: 50%;
+                border-radius: 50%;
+                position: relative;
+            }
         }
 
-        ul,
-        ol,
-        li {
-            list-style: none
+        @media (min-width:481px) and (max-width:719px) {
+            .Product_detail_page {
+                font-size: 14px !important;
+            }
+
+            .Product_detail_page .key_box {
+                font-size: 14px;
+            }
+
+            .Product_detail_page .hashtag_box {
+                font-size: 14px;
+            }
+
+            .point05 .content .txt_group .Box .round {
+                display: inline-block;
+                vertical-align: middle;
+                width: 60px;
+                height: 60px;
+                background-color: #e76000;
+                -webkit-border-radius: 50%;
+                -moz-border-radius: 50%;
+                border-radius: 50%;
+                position: relative;
+            }
         }
 
-        img {
-            border: 0;
+        @media (min-width:720px) {
+            .Product_detail_page {
+                font-size: 14px !important;
+            }
+
+            .Product_detail_page .key_box {
+                font-size: 14px;
+            }
+
+            .Product_detail_page .hashtag_box {
+                font-size: 14px;
+            }
+
+            .point05 .content .txt_group .Box .round {
+                display: inline-block;
+                vertical-align: middle;
+                width: 70px;
+                height: 70px;
+                background-color: #e76000;
+                -webkit-border-radius: 50%;
+                -moz-border-radius: 50%;
+                border-radius: 50%;
+                position: relative;
+            }
         }
 
 
@@ -92,7 +163,7 @@
         .Product_detail_page p {
             color: #666;
             font-weight: 400;
-            font-size: 28px;
+            font-size: 1.2em;
         }
 
         .Product_detail_page p span {
@@ -106,12 +177,12 @@
             margin-bottom: 3%;
             color: #666;
             font-weight: 400;
-            font-size: 31px;
+            font-size: 1.2em;
         }
 
         .Product_detail_page h3 {
             font-weight: 600;
-            font-size: 68px;
+            font-size: 2em;
             text-align: center;
             color: #333;
             margin: 0 auto;
@@ -126,7 +197,7 @@
 
         .Product_detail_page h5 {
             font-weight: 500;
-            font-size: 26px;
+            font-size: 1.1em;
             text-transform: uppercase;
             color: #fff;
             display: inline;
@@ -152,7 +223,7 @@
 
 
 
-        /**키이미지**/
+        /**Ű�̹���**/
         .Product_detail_page .key_img {
             position: relative;
             font-size: 0;
@@ -161,7 +232,7 @@
         .Product_detail_page .key_box {
             position: absolute;
             width: 100%;
-            top: 6%;
+            top: 5%;
         }
 
         .Product_detail_page .key_img img {
@@ -172,15 +243,14 @@
         /*label*/
         .Product_detail_page .key_box .label {
             display: inline-block;
-            width: 28%;
-            max-width: 50%;
+            width: 60%;
             position: relative;
         }
 
         .Product_detail_page .key_box .label:before {
             content: '';
             width: 1px;
-            height: 86%;
+            height: 83%;
             background-color: #3d3d3d;
             position: absolute;
             bottom: 0;
@@ -190,7 +260,7 @@
         .Product_detail_page .key_box .label:after {
             content: '';
             width: 1px;
-            height: 86%;
+            height: 83%;
             background-color: #3d3d3d;
             position: absolute;
             bottom: 0;
@@ -199,7 +269,7 @@
 
         .Product_detail_page .key_box .label p.label01 {
             font-weight: 600;
-            font-size: 17px;
+            font-size: 1em;
             color: #3d3d3d;
             text-transform: uppercase;
             letter-spacing: 0.1em;
@@ -209,7 +279,7 @@
 
         .Product_detail_page .key_box .label p.label01:before {
             content: '';
-            width: 11%;
+            width: 8%;
             height: 1px;
             background-color: #3d3d3d;
             position: absolute;
@@ -220,7 +290,7 @@
 
         .Product_detail_page .key_box .label p.label01:after {
             content: '';
-            width: 11%;
+            width: 8%;
             height: 1px;
             background-color: #3d3d3d;
             position: absolute;
@@ -231,7 +301,7 @@
 
         .Product_detail_page .key_box .label p.label02 {
             font-weight: 600;
-            font-size: 28px;
+            font-size: 1.2em;
             color: #565656;
             margin-top: 1%;
             padding-bottom: 3%;
@@ -253,7 +323,7 @@
 
         .Product_detail_page .key_box h1 {
             font-weight: 600;
-            font-size: 80px;
+            font-size: 2.4em;
             color: #000;
             letter-spacing: -0.06em;
             line-height: 1.3
@@ -264,21 +334,18 @@
         }
 
         .Product_detail_page .key_box p.p01 {
-            font-size: 47px;
+            font-size: 1.6em;
             color: #000;
             margin-top: 2%;
         }
 
-        .Product_detail_page .key_tit_bottom {}
-
         .Product_detail_page .key_tit_bottom p.bottom {
-            font-size: 20px;
+
             color: #e76000;
             position: relative;
-            margin-top: 82%;
+            margin-top: 77%;
             width: 45%;
         }
-
 
 
 
@@ -345,13 +412,13 @@
         }
 
         .key_point h3 {
-            font-size: 80px;
+            font-size: 2em;
             line-height: 1.1;
             color: #e76000;
         }
 
         .key_point h3 span {
-            font-size: 0.6em;
+            font-size: 0.8em;
             color: #000;
         }
 
@@ -364,20 +431,29 @@
 
         .key_point .content .txt_group .Box {
             margin: 2% 0;
+            min-height: 40px;
+            height: 13.5vw;
+            max-height: 65px;
+            display: flex;
+            justify-content: center;
         }
 
         .key_point .content .txt_group .Box p {
             font-weight: 500;
-            font-size: 35px;
+            font-size: 1.4em;
             color: #292929;
         }
 
         .key_point .content .txt_group .Box .num {
             display: inline-block;
             vertical-align: top;
-            width: 9%;
+            width: 14%;
             background-color: #e76000;
-            padding: 1% 0;
+            box-sizing: border-box;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
         }
 
         .key_point .content .txt_group .Box .num_long {
@@ -391,16 +467,20 @@
         .key_point .content .txt_group .Box .txt {
             display: inline-block;
             vertical-align: top;
-            border: 5px solid #cdd1d4;
-            width: 89%;
-            padding: 1% 0;
+            border: 4px solid #cdd1d4;
+            width: 87%;
             text-align: left;
             margin-left: -3px;
+            box-sizing: border-box;
+            height: 100%;
+            display: flex;
+            display: flex;
+            align-items: center;
         }
 
         .key_point .content .txt_group .Box .num p {
             color: #fff;
-            font-size: 42px;
+            font-size: 1.8em;
         }
 
         .key_point .content .txt_group .Box .txt p {
@@ -418,13 +498,13 @@
         .point01 .content {}
 
         .point01 .content .group {
-            width: 80%;
+            width: 90%;
             margin: 0 auto;
             position: relative;
         }
 
         .point01 .content .group .main_img {
-            width: 80%;
+            width: 100%;
             margin: 0 auto;
         }
 
@@ -432,14 +512,14 @@
 
         .point01 .content .group .txt_group .Box {
             display: inline-block;
-            width: 18%;
+            width: 23%;
             vertical-align: top;
         }
 
         .point01 .content .group .txt_group .Box01 {
             position: absolute;
-            top: 17%;
-            left: 14%;
+            top: 12%;
+            left: 5%;
         }
 
         .point01 .content .group .txt_group .Box02 {
@@ -451,8 +531,8 @@
 
         .point01 .content .group .txt_group .Box03 {
             position: absolute;
-            top: 17%;
-            left: 70%;
+            top: 9%;
+            right: 5%;
         }
 
         .point01 .content .group .txt_group .Box .img {
@@ -478,7 +558,7 @@
         }
 
         .point01 .content .txt_content .group {
-            width: 80%;
+            width: 90%;
             margin: 0 auto;
         }
 
@@ -489,8 +569,9 @@
         }
 
         .point01 .content .txt_content .tit {
-            width: 12%;
-            margin-right: 5%;
+            width: 20%;
+            display: block;
+            margin: 0 auto;
         }
 
         .point01 .content .txt_content .tit .round {
@@ -502,12 +583,13 @@
             -webkit-border-radius: 2em;
             text-align: center;
             color: #fff;
-            font-size: 26px;
+            font-size: 1.4em;
         }
 
         .point01 .content .txt_content .txt {
-            width: 62%;
-            text-align: left;
+            width: 90%;
+            margin-top: 3%;
+            text-align: center;
         }
 
         .point01 .content .txt_content .txt p {
@@ -598,7 +680,7 @@
 
         .point02 .h3 p {
             font-weight: 400;
-            font-size: 50px;
+            font-size: 1.8em;
             color: #333;
         }
 
@@ -614,7 +696,7 @@
             -moz-border-radius: 2em;
             border-radius: 2em;
             font-weight: 500;
-            font-size: 35px;
+            font-size: 1.6em;
             color: #fff;
         }
 
@@ -657,13 +739,13 @@
         }
 
         .point04 .section01 .img {
-            width: 38%;
+            width: 55%;
         }
 
         .point04 .section01 .txt {
-            width: 48%;
-            margin-left: 5%;
-            text-align: left;
+            width: 90%;
+            text-align: center;
+            margin-top: 3%;
         }
 
         .point04 .content .section02 {
@@ -675,10 +757,15 @@
             width: 100%;
         }
 
+        .point04 .content .section02 .group:first-child {
+            margin-top: 0;
+        }
+
         .point04 .section02 .group .Box {
             display: inline-block;
-            width: 300px;
-            height: 300px;
+            width: 33%;
+            height: 29vw;
+            max-height: 213.84px;
             background-color: #fef5ee;
             border: 0;
             border-radius: 50%;
@@ -714,9 +801,26 @@
 
         .point04 .section02 .group .arrow {
             display: inline-block;
-            font-size: 30px;
+            font-size: 1.6em;
             color: #000;
             margin: 0 4%;
+        }
+
+        .point04 .section02 .group .arrow_02 {
+            transform: rotate(180deg);
+        }
+
+        .point04 .section02 .group_arrow {
+            width: 54%;
+            margin: 0 auto;
+        }
+
+        .point04 .section02 .group_arrow .arrow_bt {
+            display: inline-block;
+            font-size: 1.6em;
+            color: #000;
+            transform: rotate(90deg);
+            margin: 4% 0;
         }
 
         .point04 .section02 .group .Box,
@@ -733,7 +837,7 @@
         }
 
         .point04 .section03 {
-            width: 94%;
+            width: 100%;
             margin: 0 auto;
             margin-top: 12%;
             background-color: #fff;
@@ -741,7 +845,7 @@
         }
 
         .point04 .section03 .tit_round {
-            width: 30%;
+            width: 70%;
             background-color: #e76000;
             padding: 1% 2%;
             border-radius: 2em;
@@ -750,10 +854,9 @@
             text-align: center;
             margin: 0 auto;
             color: #fff;
-            font-size: 30px;
+            font-size: 1.4em;
             font-weight: 600;
-            line-height: 35px;
-            margin-top: -2.5%;
+            margin-top: -4.5%;
         }
 
         .point04 .section03_img {
@@ -763,7 +866,7 @@
         .point04 .section03_content {
             text-align: left;
             background-color: #fff;
-            width: 85%;
+            width: 100%;
             margin: 0 auto;
             padding: 5%;
         }
@@ -783,7 +886,7 @@
         }
 
         .point04 .section03_check {
-            width: 4%;
+            width: 7%;
         }
 
         .point04 .section03_txt {
@@ -801,12 +904,13 @@
 
         .point04 .section04 .container .Box {
             display: flex;
+            flex-direction: column;
             align-items: center;
             text-align: left;
             background-color: #e76000;
             box-sizing: border-box;
-            border-top-left-radius: 19em;
-            border-bottom-left-radius: 19em;
+            border-top-left-radius: 4em;
+            border-bottom-left-radius: 4em;
             padding: 2% 2% 2% 2%;
         }
 
@@ -816,12 +920,13 @@
         }
 
         .point04 .section04 .container .Box .txt_box {
-            margin-left: 5%;
             flex-grow: 1;
+            text-align: center;
+            margin-top: 3%;
         }
 
         .point04 .section04 .container .Box .txt_box p {
-            font-size: 30px;
+            font-size: 1.2em;
             color: #fff;
         }
 
@@ -831,7 +936,7 @@
 
         .point04 .section04 .container .Box .txt_box p.tit {
             font-weight: 600;
-            font-size: 50px;
+            font-size: 1.6em;
             line-height: 1.1;
         }
 
@@ -840,9 +945,7 @@
             text-transform: uppercase;
         }
 
-        .point04 .section04 .container .Box .txt_box p.txt {
-            line-height: 1.8;
-        }
+        .point04 .section04 .container .Box .txt_box p.txt {}
 
         .point04 .section04 .container .Box .txt_box p:nth-of-type(2) {
             margin-top: 2%;
@@ -855,12 +958,13 @@
         .point04 .section04 .container:last-child {}
 
         .point04 .section04 .container:last-child .Box {
-            text-align: right;
+            text-align: center;
+            ;
             background-color: #dfbc27;
-            -webkit-border-radius: 0 19em 19em 0;
-            -moz-border-radius: 0 19em 19em 0;
-            border-radius: 0 19em 19em 0;
-            flex-direction: row-reverse;
+            -webkit-border-radius: 0 4em 4em 0;
+            -moz-border-radius: 0 4em 4em 0;
+            border-radius: 0 4em 4m 0;
+            flex-direction: column;
         }
 
         .point04 .section04 .container:last-child .Box .txt_box {
@@ -878,7 +982,7 @@
 
         .point04 p.sub_txt {
             font-weight: 300;
-            font-size: 30px;
+            font-size: 1.2em;
             color: #333;
             margin-top: 3%;
         }
@@ -892,12 +996,12 @@
 
         .point05 p.sub_p {
             font-weight: 500;
-            font-size: 40px;
+            font-size: 1.4em;
             color: #333;
         }
 
         .point05 .content {
-            width: 85%;
+            width: 90%;
             margin: 0 auto;
             margin-top: 5%;
         }
@@ -905,15 +1009,15 @@
         .point05 .content .img {
             display: inline-block;
             vertical-align: middle;
-            width: 46%;
+            width: 80%;
         }
 
         .point05 .content .txt_group {
             display: inline-block;
             vertical-align: middle;
             background-color: #f3f3f3;
-            margin-left: 3%;
-            width: 50%;
+            margin-top: 3%;
+            width: 100%;
             -webkit-border-radius: 2em;
             -moz-border-radius: 2em;
             border-radius: 2em;
@@ -923,7 +1027,7 @@
         }
 
         .point05 .content .txt_group .Box {
-            width: 80%;
+            width: 95%;
             margin: 0 auto;
             margin-top: 3%;
         }
@@ -932,20 +1036,8 @@
             margin-top: 0;
         }
 
-        .point05 .content .txt_group .Box .round {
-            display: inline-block;
-            vertical-align: middle;
-            width: 120px;
-            height: 120px;
-            background-color: #e76000;
-            -webkit-border-radius: 50%;
-            -moz-border-radius: 50%;
-            border-radius: 50%;
-            position: relative;
-        }
-
         .point05 .content .txt_group .Box .round p {
-            font-size: 42px;
+            font-size: 1.6em;
             color: #fff;
             position: absolute;
             top: 50%;
@@ -964,7 +1056,7 @@
 
         .point05 .content .txt_group .Box .txt p {
             font-weight: 500;
-            font-size: 35px;
+            font-size: 1.4em;
             color: #333;
         }
 
@@ -985,7 +1077,7 @@
         .recommend .content {}
 
         .recommend .content .img {
-            width: 47%;
+            width: 60%;
             margin: 0 auto;
         }
 
@@ -996,12 +1088,12 @@
         .recommend .content .txt_group .Box {
             display: inline-block;
             vertical-align: top;
-            width: calc(25% - 0em);
+            width: calc(45% - 0em);
             padding: 3% 3%;
             position: relative;
         }
 
-        .recommend .content .txt_group .Box:nth-child(3n+2):before {
+        .recommend .content .txt_group .Box:nth-child(2n+2):before {
             content: '';
             width: 1px;
             height: 4em;
@@ -1012,30 +1104,20 @@
             transform: translateY(-50%);
         }
 
-        .recommend .content .txt_group .Box:nth-child(3n+2):after {
-            content: '';
-            width: 1px;
-            height: 4em;
-            background-color: #c8c8c8;
-            position: absolute;
-            top: 50%;
-            right: 0;
-            transform: translateY(-50%);
-        }
-
+        /* .recommend .content .txt_group .Box:nth-child(3n+2):after {content: ''; width: 1px; height: 4em; background-color: #c8c8c8; position: absolute; top: 50%; right: 0; transform: translateY(-50%);} */
         .recommend .content .txt_group .Box .icon {
-            width: 60%;
+            width: 40%;
             margin: 0 auto;
         }
 
         .recommend .content .txt_group .Box .txt {
             width: 100%;
             margin: 0 auto;
-            margin-top: 3%;
+            margin-top: 6%;
         }
 
         .recommend .content .txt_group .Box .txt p {
-            font-size: 26px;
+            font-size: 1.2em;
             color: #333;
         }
 
@@ -1069,7 +1151,7 @@
 
         .product_point .content .group03 h4 {
             font-weight: 600;
-            font-size: 55px;
+            font-size: 1.6em;
             color: #333;
             position: absolute;
             top: 80%;
@@ -1090,7 +1172,7 @@
         }
 
         .Health_info .Hinfo_info_tit {
-            width: 95%;
+            width: 97%;
             margin: 0 auto;
         }
 
@@ -1098,27 +1180,26 @@
             position: relative;
         }
 
-        .Health_info .Hinfo_info_subject h2 {
-            width: 95%;
+        .Hinfo_info_subject h2 {
             position: absolute;
             top: 50%;
             left: 50%;
             transform: translate(-50%, -50%);
-            color: #fff;
-            font-size: 60px;
+            font-size: 2em !important;
             font-weight: 700;
             text-align: center;
             text-transform: uppercase;
-            line-height: 0.8;
+            color: #fff;
         }
 
-        .Health_info .Hinfo_info_subject h2 span {
-            font-size: 25px;
+        .Hinfo_info_subject h2 span {
+            display: block;
+            font-size: 0.6em;
             letter-spacing: 0.2em;
         }
 
         .Health_info .content {
-            width: 95%;
+            width: 97%;
             margin: 0 auto;
             margin-top: 5%;
         }
@@ -1127,7 +1208,6 @@
 
         .Health_info .content .group01 .container {
             margin-top: 5%;
-            display: flex;
         }
 
         .Health_info .content .group01 .container .Box {
@@ -1136,7 +1216,7 @@
 
         .Health_info .content .group01 .container .Box p.tit {
             font-weight: 500;
-            font-size: 35px;
+            font-size: 1.8em;
             color: #333;
             margin-bottom: 2%;
         }
@@ -1144,57 +1224,56 @@
         .Health_info .content .group01 .container .Box .item_txt {
             position: absolute;
             width: 100%;
+            text-align: left;
         }
 
         .Health_info .content .group01 .container .Box .item_txt01 {
-            top: 15.4%;
-            left: -7%;
+            top: 23%;
+            left: 25%;
         }
 
         .Health_info .content .group01 .container .Box .item_txt02 {
-            top: 32.1%;
-            left: -4%;
+            top: 40%;
+            left: 25%;
         }
 
         .Health_info .content .group01 .container .Box .item_txt03 {
-            top: 48%;
-            left: -4%;
+            top: 57%;
+            left: 25%;
         }
 
-        .Health_info .content .group01 .container .Box:last-child {
-            margin-left: -13%;
-        }
+        .Health_info .content .group01 .container .Box:last-child {}
 
         .Health_info .content .group01 .container .Box:last-child .item_txt01 {
-            top: 15.3%;
-            left: 0%;
+            top: 20%;
+            left: 38%;
         }
 
         .Health_info .content .group01 .container .Box:last-child .item_txt02 {
-            top: 32.1%;
-            left: 6%;
+            top: 36%;
+            left: 38%;
         }
 
         .Health_info .content .group01 .container .Box:last-child .item_txt03 {
-            top: 48.8%;
-            left: 6%;
+            top: 52%;
+            left: 38%;
         }
 
         .Health_info .content .group01 .container .Box:last-child .item_txt04 {
-            top: 65.6%;
-            left: 8%;
+            top: 68%;
+            left: 38%;
         }
 
         .Health_info .content .group01 .container .Box:last-child .item_txt05 {
-            top: 82.2%;
-            left: 8%;
+            top: 84%;
+            left: 38%;
         }
 
         .Health_info .content .group01 .container .Box .item_txt p {
             color: #333;
             display: inline-block;
             background-color: #fff;
-            padding: 1% 4% 2.6% 10%;
+            padding: 2% 4% 2% 5%;
             -webkit-border-radius: 0 2em 2em 0;
             -moz-border-radius: 0 2em 2em 0;
             border-radius: 0 2em 2em 0;
@@ -1207,20 +1286,14 @@
             color: #333;
         }
 
-        .Health_info .content .group01 .container .Box:last-child .item_txt02 p {
-            padding: 1% 4% 2.5% 3%;
-        }
-
-        .Health_info .content .group01 .container .Box:last-child .item_txt03 p {
-            padding: 1% 4% 2.6% 3%;
-        }
-
+        /* .Health_info .content .group01 .container .Box:last-child .item_txt02 p {padding: 1% 4% 2.4% 3%;}
+  .Health_info .content .group01 .container .Box:last-child .item_txt03 p {padding: 1% 4% 2.4% 3%;}*/
         .Health_info .content .group01 .container .Box:last-child .item_txt04 p {
-            padding: 1% 4% 2.5% 5%;
+            padding: 2% 4% 2% 8%;
         }
 
         .Health_info .content .group01 .container .Box:last-child .item_txt05 p {
-            padding: 1% 4% 2.7% 29%;
+            padding: 2% 4% 2% 16%;
         }
 
         .Health_info .content .group01 p.source {
@@ -1237,7 +1310,7 @@
         }
 
         .Health_info .content .group02 p.sub_p {
-            font-size: 40px;
+            font-size: 1.6em;
             color: #333;
             margin-top: 1%;
         }
@@ -1248,7 +1321,7 @@
 
         .Health_info .content .group02 .Box p {
             font-weight: 500;
-            font-size: 33px;
+            font-size: 1.2em;
             color: #000;
             position: absolute;
             width: 13%;
@@ -1256,27 +1329,32 @@
 
         .Health_info .content .group02 .Box p.p01 {
             top: 88%;
-            left: 17%;
+            left: 20%;
+            transform: translateX(-50%);
         }
 
         .Health_info .content .group02 .Box p.p02 {
             top: 88%;
-            left: 32%;
+            left: 37%;
+            transform: translateX(-50%);
         }
 
         .Health_info .content .group02 .Box p.p03 {
             top: 88%;
-            left: 47.5%;
+            left: 54%;
+            transform: translateX(-50%);
         }
 
         .Health_info .content .group02 .Box p.p04 {
             top: 88%;
-            left: 62.5%;
+            left: 71%;
+            transform: translateX(-50%);
         }
 
         .Health_info .content .group02 .Box p.p05 {
             top: 88%;
-            left: 78%;
+            left: 88%;
+            transform: translateX(-50%);
         }
 
         .Health_info .content .group02 h3:nth-of-type(2) {
@@ -1289,13 +1367,16 @@
         }
 
         .Health_info .content .group02 p.sub_p:nth-of-type(2) {
-            font-size: 35px;
+            font-size: 1.4em;
         }
 
         /**각종인증사항**/
         .certifications {
             width: 100%;
-            margin: 8% 0;
+            padding-top: 3%;
+            /*10%*/
+            padding-bottom: 8%;
+            margin-bottom: 8%;
         }
 
         .certifications .certifi_info_tit {
@@ -1308,21 +1389,21 @@
         }
 
         .certifi_info_subject h2 {
+            width: 100%;
             position: absolute;
             top: 50%;
             left: 50%;
             transform: translate(-50%, -50%);
-            font-size: 60px;
+            font-size: 2em !important;
             font-weight: 700;
             text-align: center;
             text-transform: uppercase;
             color: #fff;
-            width: 100%;
-            line-height: 60px;
         }
 
         .certifi_info_subject h2 span {
-            font-size: 30px;
+            display: block;
+            font-size: 0.6em;
         }
 
         .certifications img {
@@ -1332,7 +1413,7 @@
         .certifi_info_content img {}
 
         .certifi_01 {
-            width: 90%;
+            width: 95%;
             margin: 0 auto;
             text-align: left;
             margin-top: 5%;
@@ -1340,21 +1421,25 @@
 
         .certifi_01 .certifi_01_img {
             display: inline-block;
+            width: 19%;
         }
 
         .certifications h5 {
-            font-size: 25px;
+            font-size: 1.4em !important;
             font-weight: 700;
             color: #000;
-            background: none;
-            display: block;
+            border-bottom: 0;
+            background-color: initial;
             padding: 0;
-            text-transform: none;
-            border: none;
+        }
+
+        .certifications h5 {
+            display: block;
+            border-bottom: none;
         }
 
         .certifications h6 {
-            font-size: 22px;
+            font-size: 1.2em !important;
             font-weight: 700;
             color: #333;
             margin-top: 1.2%;
@@ -1366,15 +1451,14 @@
         }
 
         .certifications p {
-            font-size: 16px;
+            font-size: 1.2em;
             color: #555;
-            line-height: 24px;
             margin-top: 1.5%;
         }
 
         .certifi_01_content {
             display: inline-block;
-            width: 80%;
+            width: 77%;
             margin-left: 2.5%;
             vertical-align: top;
         }
@@ -1396,7 +1480,8 @@
 <!--key_tit-->
 
 <div class="key_tit_bottom">
-<p class="bottom">*1일 섭취량 2정(1,200 mg) 기준<br />
+<p class="bottom">*1일 섭취량 2정<br />
+(1,200 mg) 기준<br />
 비타민 C 800 mg 함유</p>
 </div>
 </div>
@@ -1425,7 +1510,8 @@
 </div>
 
 <div class="txt">
-<p><span class="small">항산화 건강을 위한 비타민, 800% 비타민C 함유(일일 영양성분 기준서 대비)</span></p>
+<p><span class="small">항산화 건강을 위한 비타민, 800% 비타민C 함유<br />
+(일일 영양성분 기준서 대비)</span></p>
 </div>
 </div>
 
@@ -1528,8 +1614,6 @@
 <div class="h3">
 <p>높은 함량 항산화 비타민</p>
 
-<p>&nbsp;</p>
-
 <h3>비타민 C 800 mg</h3>
 </div>
 
@@ -1561,7 +1645,7 @@ Quali&reg;-C(퀄리씨)의 생산과정</h3>
 <div class="img"><img decoding="async" loading="lazy" alt="" src="https://cdn.gcooperp.com/storage/global_image/General_Balance_Mega_Vitamin_C/img06.png" /></div>
 
 <div class="txt">
-<p>Quali&reg;-C(퀄리씨) 비타민C는 GMO가 아닌&nbsp;Non-GMO 유럽산 옥수수를 원재료로 사용하여&nbsp;영국에서 생산되고있습니다.&nbsp;옥수수의 전분에서&nbsp;포도당을 추출한 후,&nbsp;발효와 정제 과정을 거쳐&nbsp;순도 100%에 가까운 비타민C를 생산합니다.</p>
+<p>Quali&reg;-C(퀄리씨) 비타민C는 GMO가 아닌Non-GMO 유럽산 옥수수를 원재료로 사용하여영국에서 생산되고 있습니다.옥수수의 전분에서포도당을 추출한후,발효와 정제 과정을 거쳐순도 100%에 가까운 비타민C를 생산합니다.</p>
 </div>
 </div>
 <!--section01-->
@@ -1590,9 +1674,26 @@ Quali&reg;-C(퀄리씨)의 생산과정</h3>
 </div>
 </div>
 <!--inner--></div>
+<!--Box--></div>
+<!--group-->
+
+<div class="group_arrow ta_r">
+<div class="arrow arrow_bt">&rarr;</div>
+</div>
+
+<div class="group">
+<div class="Box">
+<div class="inner_box">
+<div class="img"><img decoding="async" loading="lazy" alt="" src="https://cdn.gcooperp.com/storage/global_image/General_Balance_Mega_Vitamin_C/img010.png" /></div>
+
+<div class="txt">
+<p>포도당</p>
+</div>
+</div>
+<!--inner--></div>
 <!--Box-->
 
-<div class="arrow">&rarr;</div>
+<div class="arrow arrow_02">&rarr;</div>
 
 <div class="Box">
 <div class="inner_box">
@@ -1606,22 +1707,11 @@ Quali&reg;-C(퀄리씨)의 생산과정</h3>
 <!--Box--></div>
 <!--group-->
 
-<div class="arrow_R">&darr;</div>
+<div class="group_arrow ta_l">
+<div class="arrow arrow_bt">&rarr;</div>
+</div>
 
 <div class="group">
-<div class="Box">
-<div class="inner_box">
-<div class="img"><img decoding="async" loading="lazy" alt="" src="https://cdn.gcooperp.com/storage/global_image/General_Balance_Mega_Vitamin_C/img012.png" /></div>
-
-<div class="txt">
-<p>비타민C</p>
-</div>
-</div>
-<!--inner--></div>
-<!--Box-->
-
-<div class="arrow">&larr;</div>
-
 <div class="Box">
 <div class="inner_box">
 <div class="img"><img decoding="async" loading="lazy" alt="" src="https://cdn.gcooperp.com/storage/global_image/General_Balance_Mega_Vitamin_C/img011.png" /></div>
@@ -1633,19 +1723,19 @@ Quali&reg;-C(퀄리씨)의 생산과정</h3>
 <!--inner--></div>
 <!--Box-->
 
-<div class="arrow">&larr;</div>
+<div class="arrow">&rarr;</div>
 
 <div class="Box">
 <div class="inner_box">
-<div class="img"><img decoding="async" loading="lazy" alt="" src="https://cdn.gcooperp.com/storage/global_image/General_Balance_Mega_Vitamin_C/img010.png" /></div>
+<div class="img"><img decoding="async" loading="lazy" alt="" src="https://cdn.gcooperp.com/storage/global_image/General_Balance_Mega_Vitamin_C/img012.png" /></div>
 
 <div class="txt">
-<p>포도당</p>
+<p>비타민C</p>
 </div>
 </div>
 <!--inner--></div>
 <!--Box--></div>
-<!--group--></div>
+</div>
 <!--section02-->
 
 <div class="section03">
@@ -1676,7 +1766,7 @@ Quali&reg;-C(퀄리씨)의 생산과정</h3>
 <div class="section03_check"><img decoding="async" loading="lazy" alt="" src="https://cdn.gcooperp.com/storage/global_image/General_Balance_Mega_Vitamin_C/check.png" /></div>
 
 <div class="section03_txt">
-<p>정제 과정 등 비타민C를 만드는 데 필요한 모든 물은&nbsp;<span>스코틀랜드의 깨끗한 물 사용</span></p>
+<p>정제 과정 등 비타민C를 만드는 데 필요한 모든 물은<span>스코틀랜드의 깨끗한 물 사용</span></p>
 </div>
 </div>
 
@@ -1686,7 +1776,7 @@ Quali&reg;-C(퀄리씨)의 생산과정</h3>
 <div class="section03_check"><img decoding="async" loading="lazy" alt="" src="https://cdn.gcooperp.com/storage/global_image/General_Balance_Mega_Vitamin_C/check.png" /></div>
 
 <div class="section03_txt">
-<p>열과 빛에 민감한 비타민C의 특성을 반영해&nbsp;<span>원재료가 투입된 후 비타민C가 되기까지&nbsp;외부 노출 없이 생산</span></p>
+<p>열과 빛에 민감한 비타민C의 특성을 반영해<span>원재료가 투입된 후 비타민C가 되기까지외부 노출 없이 생산</span></p>
 </div>
 </div>
 </div>
@@ -1831,9 +1921,7 @@ Quali&reg;-C(퀄리씨)의 생산과정</h3>
 <div class="icon"><img decoding="async" loading="lazy" alt="" src="https://cdn3.gcooperp.com/storage/global_image/General_Balance_Vitamin_C/img05_n02.png" /></div>
 
 <div class="txt">
-<p>항산화 비타민으로<br />
-유해산소로부터<br />
-인체를 보호하고자 하시는 분</p>
+<p>항산화 비타민으로 유해산소로부터 인체를 보호하고자 하시는 분</p>
 </div>
 </div>
 <!--Box-->
@@ -1852,8 +1940,7 @@ Quali&reg;-C(퀄리씨)의 생산과정</h3>
 <div class="icon"><img decoding="async" loading="lazy" alt="" src="https://cdn3.gcooperp.com/storage/global_image/General_Balance_Vitamin_C/img05_n04.png" /></div>
 
 <div class="txt">
-<p>기초 건강을 지키고,<br />
-생활의 활력을 원하시는 분</p>
+<p>기초 건강을 지키고, 생활의 활력을 원하시는 분</p>
 </div>
 </div>
 <!--Box-->
@@ -1862,8 +1949,7 @@ Quali&reg;-C(퀄리씨)의 생산과정</h3>
 <div class="icon"><img decoding="async" loading="lazy" alt="" src="https://cdn3.gcooperp.com/storage/global_image/General_Balance_Vitamin_C/img05_n05.png" /></div>
 
 <div class="txt">
-<p>에너지 대사가 활발한<br />
-청소년 및 중장년</p>
+<p>에너지 대사가 활발한 청소년 및 중장년</p>
 </div>
 </div>
 <!--Box-->
@@ -1872,8 +1958,7 @@ Quali&reg;-C(퀄리씨)의 생산과정</h3>
 <div class="icon"><img decoding="async" loading="lazy" alt="" src="https://cdn3.gcooperp.com/storage/global_image/General_Balance_Vitamin_C/img05_n06.png" /></div>
 
 <div class="txt">
-<p>평소 운동을 즐기거나<br />
-에너지 사용량이 많으신 분</p>
+<p>평소 운동을 즐기거나 에너지 사용량이 많으신 분</p>
 </div>
 </div>
 <!--Box--></div>
@@ -1910,7 +1995,7 @@ Quali&reg;-C(퀄리씨)의 생산과정</h3>
 <div class="Box">
 <p class="tit">남성</p>
 
-<div class="item_box"><img decoding="async" loading="lazy" alt="" src="https://cdn3.gcooperp.com/storage/global_image/General_Balance_Vitamin_C/img06_03.png" />
+<div class="item_box"><img decoding="async" loading="lazy" alt="" src="https://cdn3.gcooperp.com/storage/global_image/General_Balance_Vitamin_C/img06_01.png" />
 <div class="item_txt item_txt01">
 <p>12세~14세 / <span>90 mg</span></p>
 </div>
@@ -1928,7 +2013,7 @@ Quali&reg;-C(퀄리씨)의 생산과정</h3>
 <div class="Box">
 <p class="tit">여성</p>
 
-<div class="item_box"><img decoding="async" loading="lazy" alt="" src="https://cdn3.gcooperp.com/storage/global_image/General_Balance_Vitamin_C/img06_04.png" />
+<div class="item_box"><img decoding="async" loading="lazy" alt="" src="https://cdn3.gcooperp.com/storage/global_image/General_Balance_Vitamin_C/img06_05.png" />
 <div class="item_txt item_txt01">
 <p>12세~14세 / <span>90 mg</span></p>
 </div>
@@ -2003,7 +2088,7 @@ Quali&reg;-C(퀄리씨)의 생산과정</h3>
 
 <h6><span>비코프인증(B-Corp Certified)</span>이란?</h6>
 
-<p>B-Corp은 비즈니스를 통해 사회 환경적 문제를 해결하고 사회에 긍정적인 영향을 끼치는 기업을 확대하기 위해서 2007년 BLab (미국비영리 조직)이 만든글로벌 사회적 기업 인증 제도입니다.</p>
+<p>B-Corp은 비즈니스를 통해 사회 환경적 문제를 해결하고 사회에 긍정적인 영향을 끼치는 기업을 확대하기 위해서 2007년 BLab (미국비영리 조직)이 만든 글로벌 사회적 기업 인증 제도입니다.</p>
 </div>
 </div>
 <!--certifi_01_content--></div>
@@ -2057,6 +2142,65 @@ Quali&reg;-C(퀄리씨)의 생산과정</h3>
 <!--각종인증사항--></div>
                         
                     </div>
-                </div>
-                
-</div></div></div></div></div></body></html>
+                    <!-- FAQ 컨텐츠 박스 추가 20210128-->
+                    <div class="tab-view-box product_faq"> <div class="product_info">
+<div class="product_info-table">
+<ul>
+	<li>
+	<div class="faq_tit_q"><span><span>Q.&nbsp;</span></span></div>
+
+	<div class="faq_cont_q"><span><span><span>제너럴 밸런스 비타민 C 섭취는 방법은?</span></span></span></div>
+	</li>
+	<li>
+	<div class="faq_tit_a"><span><span>A.&nbsp;</span></span></div>
+
+	<div class="faq_cont_a"><span><span><span>비타민 C 를 공복에 섭취하면 오히려 속이 쓰린 등의 증싱이 나타날수 있으므로 식후에 복용하거나, 식사 도중에 섭취를 권해 드립니다 .<br />
+	이렇게 섭취 한다면 위에 부담을 덜어주는 역할과 함께 흡수율이 높아져 항산화 효능을 좀더 얻을수 있습니다 .</span></span></span></div>
+	</li>
+	<li>
+	<div class="faq_tit_q"><span><span>Q.&nbsp;</span></span></div>
+
+	<div class="faq_cont_q"><span><span><span>비타민 C 는 산성 인가요?</span></span></span></div>
+	</li>
+	<li>
+	<div class="faq_tit_a"><span><span>A.&nbsp;</span></span></div>
+
+	<div class="faq_cont_a"><span><span><span>비타민C (학명은 아스코르브산)는 체내에 들어가면 바로 알카리성으로 변합니다. </span><br />
+	<span>때문에 비타민C는 체내 활성화를 높이고, 산성식품을 중화시키고, 체내에서 칼슘의 흡수를 돕는 역할을 합니다. </span></span></span></div>
+	</li>
+	<li>
+	<div class="faq_tit_q"><span><span>Q.&nbsp;</span></span></div>
+
+	<div class="faq_cont_q"><span><span><span>섭취후 부작용은 있나요?</span></span></span></div>
+	</li>
+	<li>
+	<div class="faq_tit_a"><span><span>A.&nbsp;</span></span></div>
+
+	<div class="faq_cont_a"><span><span><span>하루 2000mg 이상의 비타민C를 섭취하면 ▲설사 ▲속 쓰림 ▲복통 ▲두통 ▲발작 등의 부작용 발생 위험이 커진다. </span><br />
+	<span>신장결석이 있는 사람이라면 특히 더 주의해야 합니다.</span></span></span></div>
+	</li>
+	<li>
+	<div class="faq_tit_q"><span><span>Q.&nbsp;</span></span></div>
+
+	<div class="faq_cont_q"><span><span><span>임산부/수유부가 섭취해도 되나요?</span></span></span></div>
+	</li>
+	<li>
+	<div class="faq_tit_a"><span><span>A.&nbsp;</span></span></div>
+
+	<div class="faq_cont_a"><span><span><span>임산부/ 수유부에는 꼭 드셔야 하는 제품으로 임산부는 임신 주기에 따라 섭취 요청 드리며, 수유부에 경우 1일 표준 섭취량 데로 섭취 하시면 됩니다.<br />
+	다만 체질에 따라 문제가 발생할 수 있으니 의사와 상담하시어 섭취하시기 바랍니다.</span></span></span></div>
+	</li>
+	<li>
+	<div class="faq_tit_q"><span><span>Q.&nbsp;</span></span></div>
+
+	<div class="faq_cont_q"><span><span><span>몇살부터 섭취가 가능한가요 </span><span>?</span></span></span></div>
+	</li>
+	<li>
+	<div class="faq_tit_a"><span><span>A.&nbsp;</span></span></div>
+
+	<div class="faq_cont_a"><span><span><span>만 10세부터 섭취 하실 것을 권장합니다.</span></span></span></div>
+	</li>
+</ul>
+</div>
+</div> </div>
+                    </div></div></div></div></div></body></html>

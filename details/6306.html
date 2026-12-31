@@ -29,13 +29,84 @@
                     .product_info-table li>div:last-child{display:table-cell;background-color:#fff;vertical-align:middle}
                     iframe{width:100%;height:100%;}
                 </style><style>html,body{margin:0;padding:0;background:#fff;overflow:hidden}#wrap,#view-box,.outer,.view-detail-box,.tab-detail-box{margin:0!important;padding:0!important;border:0!important;width:100%!important;min-height:0!important}.tab-view-box{display:block!important}img{max-width:100%;height:auto}.btn-expand,.btn-expand+br{display:none!important}iframe.yt{display:block;width:100%!important;aspect-ratio:16/9;height:auto!important;border:0;margin:10px 0}</style></head><body id="body"><div id="wrap"><div id="view-box"><div class="outer"><div class="view-detail-box"><div class="tab-detail-box"><div class="tab-view-box on">
-                    
-                    <div class="product_detail">
+                                                    <div>
+                                <!-- 제품상세보기 이미지는 새창으로 열린다-->
+                                <a href="https://vcshop.gcoop.com/Imgpop?seq_pd=6306" class="btn-expand btn-expand2" xxtarget="_blank">
+                                    <i class="fal fa-search-plus"></i>
+                                    <span class="col_w">&nbsp;클릭하시면 상세페이지 확대가 가능합니다.</span>
+                                </a>
+                            </div>
+                                                <br>
+                        <!--//<i class="fal fa-search-plus"></i>-->
                         
-                                                <div class="pdt_detail_img" align='center' style="padding:10px;"><br><br><br></div>
-                    </div>
-                    <div class="pdt_detail_img">
-                                                <style type="text/css">.Product_detail_page h1,
+                        
+                        
+                        <div align='center'>
+                                                                                                            </div>
+                                                <style type="text/css">@media (max-width:480px) {
+        .Product_detail_page {
+            font-size: 10px !important;
+        }
+
+        .arrow>img {
+            width: 60% !important;
+            position: relative;
+            top: -2.5em;
+        }
+
+        .cotton .p01 {
+            position: absolute;
+            top: -5%;
+            left: 10%;
+            font-size: 1em;
+        }
+
+        .cotton .p02 {
+            position: absolute;
+            top: 15%;
+            left: 70%;
+            font-size: 1em;
+        }
+
+        .cotton .p03 {
+            position: absolute;
+            top: 44%;
+            left: 70%;
+            font-size: 1em;
+        }
+    }
+
+    /*Tablet*/
+    @media (min-width:481px) {
+        .Product_detail_page {
+            font-size: 14px !important;
+        }
+
+        .cotton .p01 {
+            position: absolute;
+            top: 0%;
+            left: 10%;
+            font-size: 1em;
+        }
+
+        .cotton .p02 {
+            position: absolute;
+            top: 19%;
+            left: 70%;
+            font-size: 1em;
+        }
+
+        .cotton .p03 {
+            position: absolute;
+            top: 48%;
+            left: 70%;
+            font-size: 1em;
+        }
+    }
+
+
+
+    .Product_detail_page h1,
     h2,
     h3,
     h4,
@@ -63,10 +134,12 @@
 
     .Product_detail_page {
         width: 100%;
-        max-width: 1200px;
+        max-width: 720px;
         margin: 0 auto;
         padding: 0;
-        font-family: '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''' Noto Sans KR'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''', sans-serif;
+        overflow-x: hidden;
+        -webkit-text-size-adjust: none;
+        font-family: "Noto Sans KR", sans-serif;
         text-align: center;
         font-weight: 400;
         letter-spacing: -0.05em;
@@ -76,12 +149,12 @@
     .Product_detail_page p {
         color: #666;
         font-weight: 400;
-        font-size: 22px;
+        font-size: 1.2em;
     }
 
     .Product_detail_page h3 {
         font-weight: 600;
-        font-size: 50px;
+        font-size: 2em !important;
         text-align: center;
         color: #000;
     }
@@ -92,16 +165,13 @@
 
     .Product_detail_page h5 {
         font-weight: 600;
-        font-size: 20px;
+        font-size: 1.4em !important;
         text-transform: uppercase;
         color: #000;
     }
 
-
-
     .Product_key_img {
         position: relative;
-        height: 1528px;
     }
 
     .Product_key_img img {
@@ -112,43 +182,43 @@
         position: absolute;
         width: 100%;
         text-align: center;
-        margin-top: 8.3%;
+        margin-top: 5%;
     }
 
     .Product_key_txt h1,
     .Product_key_txt .p03 {
         color: #4c4c4c;
-        font-size: 25px;
+        font-size: 1.4em !important;
     }
 
     .Product_key_txt .p01 {
         text-transform: uppercase;
-        font-size: 15px;
-        letter-spacing: 0.2em;
+        font-size: 1em;
         margin-top: 1%;
+        letter-spacing: 0em;
         color: #333333;
     }
 
     .Product_key_txt .p02 {
-        margin-top: 0.5%;
+        margin-top: 1%;
         color: #333333;
     }
 
     .Product_key_txt .p03 {
-        font-size: 40px;
-        margin-top: 6%;
+        margin-top: 5%;
+        font-size: 1.2em;
         color: #0a232e;
     }
 
     .Product_key_txt h1 {
-        font-size: 80px;
-        color: #0a232e;
+        font-size: 2.4em !important;
         font-weight: 600;
+        color: #0a232e;
     }
 
     .Product_key_txt .bar {
         width: 1px;
-        height: 35px;
+        height: 3vw;
         background-color: #fff;
         display: inline-block;
         margin-top: 2%;
@@ -157,7 +227,7 @@
 
     .Product_detail_page h5 {
         font-weight: 600;
-        font-size: 25px;
+        font-size: 1.2em;
         text-transform: uppercase;
     }
 
@@ -170,7 +240,7 @@
 
     .left_bar {
         display: inline-block;
-        width: 30%;
+        width: 35%;
         height: 1px;
         background-color: #333333;
         margin-right: 3%;
@@ -178,7 +248,7 @@
 
     .right_bar {
         display: inline-block;
-        width: 30%;
+        width: 35%;
         height: 1px;
         background-color: #333333;
         margin-left: 3%;
@@ -186,8 +256,8 @@
 
     .point_content .round {
         display: inline-block;
-        width: 100px;
-        height: 100px;
+        width: 65px;
+        height: 65px;
         border: 2px solid #333333;
         border-radius: 75px;
         -moz-border-radius: 75px;
@@ -198,14 +268,14 @@
     }
 
     .point_content .round p {
-        font-size: 15px;
+        font-size: 1.2em;
         color: #333333;
-        line-height: 28px;
+        line-height: 20px;
         margin-top: 15%;
     }
 
     .round p span {
-        font-size: 32px;
+        font-size: 1.6em;
         font-weight: 700;
         color: #333333;
     }
@@ -217,7 +287,7 @@
     }
 
     .point_content h2 {
-        font-size: 40px;
+        font-size: 2em !important;
         font-weight: 700;
         color: #333;
         margin-top: 5%;
@@ -240,8 +310,9 @@
 
 
     .point01 {
-        width: 90%;
+        width: 95%;
         margin: 0 auto;
+        margin-top: -5px;
         text-align: center;
         padding: 8% 0;
     }
@@ -258,10 +329,11 @@
 
     .point02 {
         background-color: #f7f7f7;
-        width: 90%;
+        width: 100%;
         margin: 0 auto;
         text-align: center;
-        padding: 8% 0;
+        padding: 8% 2%;
+        box-sizing: border-box;
     }
 
     .point02 .txt {
@@ -278,7 +350,7 @@
     }
 
     .Cupra .rounded {
-        width: 200px;
+        width: 40%;
         background-color: #333;
         padding: 0.5% 6%;
         border-radius: 2em;
@@ -287,9 +359,9 @@
         text-align: center;
         margin: 0 auto;
         color: #fff;
-        font-size: 25px;
+        font-size: 1.2em;
         font-weight: 500;
-        line-height: 35px;
+        line-height: 24px;
         margin-top: -3%;
     }
 
@@ -313,36 +385,25 @@
 
     .cotton {
         position: relative;
+        width: 30%;
     }
 
-    .cotton .p01 {
-        position: absolute;
-        top: 2%;
-        left: 10%;
-        font-size: 18px;
+    .cupra {
+        width: 40%;
     }
 
-    .cotton .p02 {
-        position: absolute;
-        top: 20%;
-        left: 67%;
-        font-size: 18px;
-    }
-
-    .cotton .p03 {
-        position: absolute;
-        top: 46%;
-        left: 70%;
-        font-size: 18px;
+    .cotton .tit p,
+    .cupra .tit p {
+        font-size: 1em;
+        font-weight: 500;
+        color: #000;
+        border-bottom: 1px solid #000;
+        display: inline;
     }
 
     .cotton .tit,
     .cupra .tit {
-        font-size: 25px;
-        font-weight: 500;
-        color: #000;
-        border-bottom: 1px solid #000;
-        display: inline-block;
+        vertical-align: text-bottom;
     }
 
     .Cupra_compare {
@@ -355,7 +416,7 @@
     }
 
     .Cupra_compare .rounded {
-        width: 300px;
+        width: 50%;
         background-color: #333;
         padding: 0.5% 6%;
         border-radius: 2em;
@@ -364,9 +425,9 @@
         text-align: center;
         margin: 0 auto;
         color: #fff;
-        font-size: 25px;
+        font-size: 1.2em;
         font-weight: 500;
-        line-height: 35px;
+        line-height: 24px;
         margin-top: -3%;
     }
 
@@ -405,7 +466,7 @@
     }
 
     .point03 .contents {
-        width: 90%;
+        width: 95%;
         margin: 0 auto;
         position: relative;
     }
@@ -421,12 +482,17 @@
     .point03 .txt {
         position: absolute;
         width: 100%;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
     }
 
     .point03 .txt p {
         color: #fff;
         font-weight: 300;
-        padding-top: 15%;
+        line-height: 1.8em;
+        letter-spacing: -0.1em;
     }
 
     .point03 .txt span {
@@ -435,7 +501,7 @@
     }
 
 
-    /**제품 주요성분**/
+    /**��ǰ �ֿ伺��**/
     .main_ingredient {
         padding: 7% 0;
     }
@@ -472,8 +538,8 @@
 
     .ingredient_txt .ingredient_tit,
     .ingredient_txt_R .ingredient_tit {
-        font-size: 25px;
-        font-weight: 500;
+        font-size: 1.4em;
+        font-weight: 600;
         color: #403025;
         border-bottom: 1px solid;
         display: inline-block;
@@ -490,24 +556,19 @@
 
     .ingredient_txt p,
     .ingredient_txt_R p {
-        font-size: 20px;
+        font-size: 1.2em;
         font-weight: 400;
-        line-height: 28px;
         color: #666666;
         margin-top: 1.5%;
     }
 
     .main_ingredient .content .bdb {
-        width: 85%;
-        height: 1px;
-        margin: 0 auto;
-        margin-top: -1px;
-        margin-bottom: -2px;
-        background-color: #e5e5e5;
+        width: 100%;
+        margin: 2% 0;
     }
 
     .main_ingredient .fix_txt {
-        font-size: 20px;
+        font-size: 1.2em;
         font-weight: 400;
         margin-top: 5%;
     }
@@ -521,7 +582,7 @@
     }
 
     .dermatest .img {
-        width: 16%;
+        width: 18%;
         margin: 0 auto;
     }
 
@@ -530,9 +591,8 @@
     }
 
     .dermatest h3 {
-        font-size: 43px;
+        font-size: 1.6em !important;
         font-weight: 600;
-        line-height: 55px;
         margin-top: 1%;
     }
 
@@ -548,11 +608,12 @@
     /**브랜드스토리**/
     .brand_story .point_tit {
         color: #000;
-        font-size: 3em;
+        font-size: 2em;
         font-weight: 700;
         text-align: center;
         text-transform: uppercase;
         margin-top: 1%;
+        margin-bottom: 5%;
     }
 
     .brand_story .point_tit span {
@@ -560,17 +621,17 @@
     }
 
     .brand_story {
-        width: 96%;
+        width: 100%;
         height: auto;
         border: 1px solid #b1b1b1;
         margin: 0 auto;
         margin-top: 8%;
-        /*margin-bottom: 8%;*/
         padding-bottom: 2%;
+        box-sizing: border-box;
     }
 
     .brand_story .rounded {
-        width: 200px;
+        width: 25%;
         background-color: #403025;
         border: 2px solid #000;
         padding: 0.1em 1em;
@@ -579,28 +640,28 @@
         -webkit-border-radius: 3em;
         color: #fff;
         margin: 0 auto;
-        font-size: 1.2em;
+        font-size: 0.8em;
         line-height: 1.2em;
         margin-top: -1.7%;
         text-align: center;
     }
 
     .brand_story .content {
-        width: 93%;
+        width: 95%;
         margin: 0 auto;
-        text-align: left;
-        margin-top: 3%;
-        margin-bottom: 3%;
+        text-align: center;
+        margin-bottom: 5%;
     }
 
     .brand_story .content .img,
     .brand_story .content .txt {
-        display: inline-block;
-        vertical-align: top;
+        /*display: inline-block;
+  	vertical-align: top;*/
     }
 
     .brand_story .content .img {
-        width: 50%;
+        width: 90%;
+        margin: 0 auto;
     }
 
     .brand_story .content .img img {
@@ -608,14 +669,16 @@
     }
 
     .brand_story .content .txt {
-        text-align: left;
-        width: 45%;
-        margin-left: 3%;
+        text-align: center;
+        width: 90%;
+        margin: 0 auto;
         word-break: keep-all;
+        margin-top: 5%;
     }
 
     .brand_story .brand_logo {
-        width: 50%;
+        width: 35%;
+        margin: 0 auto;
     }
 
     .brand_story .brand_logo img {
@@ -623,15 +686,16 @@
     }
 
     .brand_story .content .bd {
+        display: none;
         width: 8%;
         height: 2px;
         background-color: #666;
-        margin-top: 5%;
+        margin: 2% 0;
     }
 
     .brand_story .content .txt p {
         color: #333;
-        font-size: 22px;
+        font-size: 1.2em;
         font-weight: 400;
         margin-top: 5%;
     }
@@ -642,7 +706,7 @@
 
 
 
-    /**제품사용방법**/
+    /**��ǰ��������**/
     .HowtoUse {
         padding: 10% 0;
         background-color: #f4f4f4;
@@ -660,7 +724,7 @@
     .HowtoUse_content03 {
         display: inline-block;
         vertical-align: top;
-        width: 25%;
+        width: 40%;
     }
 
     .HowtoUse_content01,
@@ -679,7 +743,7 @@
     }
 
     .HowtoUse_contents_group01 p {
-        font-size: 20px;
+        font-size: 1.2em;
         font-weight: 500;
         color: #403025;
         padding-top: 5%;
@@ -690,7 +754,7 @@
     }
 
     .Precautions {
-        width: 80%;
+        width: 90%;
         margin: 0 auto;
         border: 1px solid #fff;
         background-color: #fff;
@@ -698,23 +762,22 @@
     }
 
     .Precautions .pre_rounded {
-        width: 200px;
+        width: 45%;
         background-color: #2c3f50;
-        padding: 0.5% 6%;
+        padding: 1% 6%;
         border-radius: 2em;
         -moz-border-radius: 2em;
         -webkit-border-radius: 2em;
         text-align: center;
         margin: 0 auto;
         color: #fff;
-        font-size: 25px;
+        font-size: 1.4em;
         font-weight: 500;
-        line-height: 35px;
         margin-top: -3%;
     }
 
     .Precautions .pre_contents {
-        width: 70%;
+        width: 90%;
         text-align: left;
         margin: 0 auto;
         padding: 5% 0;
@@ -724,21 +787,28 @@
         padding-bottom: 3%;
     }
 
+    .pre_img>img {
+        width: 100%;
+        vertical-align: middle;
+    }
+
     .pre_img,
     .pre_txt {
+        width: 5%;
         display: inline-block;
-        vertical-align: middle;
+        vertical-align: top;
     }
 
     .pre_txt {
         margin-left: 2%;
+        width: 90%;
     }
 
 
 
     /**이런 피부에 추천합니다**/
     .recommend {
-        width: 80%;
+        width: 95%;
         margin: 0 auto;
         padding-top: 10%;
     }
@@ -754,7 +824,7 @@
     }
 
     .recommend_img {
-        width: 40%;
+        width: 35%;
     }
 
     .recommend_img img {
@@ -764,9 +834,9 @@
     .recommend_main_text {
         text-align: left;
         background-color: #f7f7f7;
-        width: 45%;
-        padding: 5%;
-        margin-left: 4%;
+        width: 57%;
+        padding: 1.5%;
+        margin-left: 2%;
     }
 
     .recommend_contents .bdb {
@@ -778,14 +848,28 @@
         padding-top: 3%;
     }
 
+    .recommend_section {
+        overflow: hidden;
+    }
+
+    .recommend_check {
+        width: 8%;
+        display: inline-block;
+    }
+
+    .recommend_check>img {
+        width: 100%;
+    }
+
     .recommend_check,
     .recommend_txt {
-        display: inline-block;
         vertical-align: top;
     }
 
     .recommend_txt {
+        display: inline-block;
         margin-left: 2%;
+        width: 89%;
     }
 
     .recommend_txt p {
@@ -817,19 +901,22 @@
     }
 
     .certifi_info_subject h2 {
-        font-size: 60px;
+        width: 100%;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 2em !important;
         font-weight: 700;
         text-align: center;
         text-transform: uppercase;
-        position: absolute;
         color: #fff;
-        margin-top: 10%;
-        width: 100%;
-        line-height: 60px;
     }
 
     .certifi_info_subject h2 span {
-        font-size: 30px;
+        display: block;
+        margin-top: 0.5%;
+        font-size: 0.8em !important;
     }
 
     .certifications img {
@@ -839,7 +926,7 @@
     .certifi_info_content img {}
 
     .certifi_01 {
-        width: 90%;
+        width: 95%;
         margin: 0 auto;
         text-align: left;
         margin-top: 5%;
@@ -847,16 +934,17 @@
 
     .certifi_01 .certifi_01_img {
         display: inline-block;
+        width: 19%;
     }
 
     .certifications h5 {
-        font-size: 25px;
+        font-size: 1.6em !important;
         font-weight: 700;
         color: #000;
     }
 
     .certifications h6 {
-        font-size: 22px;
+        font-size: 1.2em !important;
         font-weight: 700;
         color: #333;
         margin-top: 1.2%;
@@ -868,15 +956,14 @@
     }
 
     .certifications p {
-        font-size: 16px;
+        font-size: 1.2em;
         color: #555;
-        line-height: 24px;
         margin-top: 1.5%;
     }
 
     .certifi_01_content {
         display: inline-block;
-        width: 80%;
+        width: 77%;
         margin-left: 2.5%;
         vertical-align: top;
     }
@@ -894,7 +981,7 @@
 <h1>하이드라 수딩 마스크팩</h1>
 </div>
 </div>
-<!--key_txt--><img decoding="async" loading="lazy" alt="" src="https://cdn3.gcooperp.com/storage/global_image/Carecella_hydra_soothing_mask_Pack/4ea/key.jpg" /></div>
+<!--key_txt--><img decoding="async" loading="lazy" alt="" src="https://cdn3.gcooperp.com/storage/global_image/Carecella_hydra_soothing_mask_Pack/4ea/key_m.jpg" /></div>
 <!--key_img-->
 
 <div class="point_content">
@@ -931,15 +1018,16 @@
 <h2><span>환경을 생각한</span> 큐프라 100% 원단<span>의</span><br />
 우수한 밀착력과 편안함</h2>
 
-<p class="txt">큐프라 100% 원단을 사용하여 피부에 <span>부드러운 촉감과 편안함, 우수한 밀착력을 선사</span>합니다.</p>
+<p class="txt">큐프라 100% 원단을 사용하여 피부에 <span>부드러운 촉감과 편안함,<br />
+우수한 밀착력을 선사</span>합니다.</p>
 
 <div class="Cupra">
 <div class="rounded">큐프라 100%란?</div>
 
 <div class="contents">
-<p>큐프라는 목화씨 린터로 만든 100% 셀룰로오스 섬유로 재생 섬유에 속합니다. 목화씨 린터는 목화씨의 원형 단면 섬유로 질 높은 가느다란 섬유입니다.<br />
-이를 추출하여 환경을 생각하여 특수 처리한 신개념 소재가 큐프라를 뜻합니다. 큐프라는 흙과 물에서 자연적인 생분해가 가능한 환경 친화적인 원단이며<br />
-사용시 촉감이 부드럽고 높은 밀착력을 갖고 있습니다.</p>
+<p>큐프라는 목화씨 린터로 만든 100% 셀룰로오스 섬유로 재생 섬유에 속합니다. 목화씨 린터는 목화씨의 원형 단면 섬유로 질 높은 가느다란 섬유입니다. 이를 추출하여 환경을 생각하여<br />
+특수 처리한 신개념 소재가 큐프라를 뜻합니다.<br />
+큐프라는 흙과 물에서 자연적인 생분해가 가능한 환경 친화적인 원단이며 사용시 촉감이 부드럽고 높은 밀착력을 갖고 있습니다.</p>
 </div>
 
 <div class="cotton">
@@ -949,14 +1037,14 @@
 
 <p class="p03">씨앗</p>
 <img decoding="async" loading="lazy" alt="" src="https://cdn3.gcooperp.com/storage/global_image/Carecella_hydra_soothing_mask_Pack/cotton.png" />
-<div>
-<p class="tit">면화와 면섬유와 린터</p>
+<div class="tit">
+<p>면화와 면섬유와 린터</p>
 </div>
 </div>
 
 <div class="cupra"><img decoding="async" loading="lazy" alt="" src="https://cdn3.gcooperp.com/storage/global_image/Carecella_hydra_soothing_mask_Pack/cupra.png" />
-<div>
-<p class="tit">큐프라 섬유</p>
+<div class="tit">
+<p>큐프라 섬유</p>
 </div>
 </div>
 </div>
@@ -1002,7 +1090,8 @@
 
 <div class="contents">
 <div class="txt">
-<p>향에 의한 자극감 마저 배제하기 위해 인공 향료는 <span>물론 별도의 향을 첨가하지 않고<br />
+<p>향에 의한 자극감 마저 배제하기 위해 인공 향료는<br />
+<span>물론 별도의 향을 첨가하지 않고<br />
 쿨링 수딩 솔루션의 순수함을 그대로 살린</span> 무향의 마스크 팩 입니다.</p>
 </div>
 <img decoding="async" loading="lazy" alt="" src="https://cdn3.gcooperp.com/storage/global_image/Carecella_hydra_soothing_mask_Pack/point03.png" /></div>
@@ -1025,7 +1114,7 @@
 <div class="ingredient_img"><img decoding="async" loading="lazy" alt="" src="https://cdn3.gcooperp.com/storage/global_image/Carecella_hydra_soothing_mask_Pack/ingredient01.png" /></div>
 
 <div class="ingredient_txt">
-<div class="ingredient_tit"><strong>베타-글루칸</strong></div>
+<div class="ingredient_tit">베타-글루칸</div>
 
 <p>버섯류, 곡류, 효모의 세포벽 등에 존재하는 물질로<br />
 피부 보호와 장벽 강화에 도움을 주고, 피부결 향상에 도움을 줍니다.</p>
@@ -1037,9 +1126,10 @@
 
 <div class="ingredient_R">
 <div class="ingredient_txt_R">
-<div class="ingredient_tit"><strong>판테놀</strong></div>
+<div class="ingredient_tit">판테놀</div>
 
-<p>수분의 증발을 막아 피부가 자체적으로 수분을 유지하는데 도움을 줍니다.</p>
+<p>수분의 증발을 막아 피부가 자체적으로<br />
+수분을 유지하는데 도움을 줍니다.</p>
 </div>
 
 <div class="ingredient_img"><img decoding="async" loading="lazy" alt="" src="https://cdn3.gcooperp.com/storage/global_image/Carecella_hydra_soothing_mask_Pack/ingredient02.png" /></div>
@@ -1052,10 +1142,9 @@
 <div class="ingredient_img"><img decoding="async" loading="lazy" alt="" src="https://cdn3.gcooperp.com/storage/global_image/Carecella_hydra_soothing_mask_Pack/ingredient03.png" /></div>
 
 <div class="ingredient_txt">
-<div class="ingredient_tit"><strong>알란토인</strong></div>
+<div class="ingredient_tit">알란토인</div>
 
-<p>주로 컴프리, 상수리나무 등에서 추출하는 성분으로 거칠어진 피부를 개선해주고<br />
-보습 효과, 피부 장벽 강화에 도움을 줍니다.</p>
+<p>주로 컴프리, 상수리나무 등에서 추출하는 성분으로 거칠어진 피부를 개선해주고 보습 효과, 피부 장벽 강화에 도움을 줍니다.</p>
 </div>
 </div>
 <!--ingredient-->
@@ -1064,7 +1153,7 @@
 
 <div class="ingredient_R">
 <div class="ingredient_txt_R">
-<div class="ingredient_tit"><strong>히아루론산(소듐하이알루로네이트</strong>)</div>
+<div class="ingredient_tit">히아루론산(소듐하이알루로네이트)</div>
 
 <p>피부 수분 증발을 막고, 적절한 수분 상태를 유지하도록 도움을 줍니다.</p>
 </div>
@@ -1079,7 +1168,7 @@
 <div class="ingredient_img"><img decoding="async" loading="lazy" alt="" src="https://cdn3.gcooperp.com/storage/global_image/Carecella_hydra_soothing_mask_Pack/ingredient05.png" /></div>
 
 <div class="ingredient_txt">
-<div class="ingredient_tit"><strong>하이드롤라이즈드콜라겐</strong></div>
+<div class="ingredient_tit">하이드롤라이즈드콜라겐</div>
 
 <p>&quot;마린콜라겐&quot;이라고 불리며, 피부에 수분을 공급하여<br />
 촉촉한 피부로 유지하는데 도움을 줍니다.</p>
@@ -1091,7 +1180,7 @@
 
 <div class="ingredient_R">
 <div class="ingredient_txt_R">
-<div class="ingredient_tit"><strong>꿀추출물</strong></div>
+<div class="ingredient_tit">꿀추출물</div>
 
 <p>피부에 보습력을 부여해줍니다.</p>
 </div>
@@ -1106,7 +1195,7 @@
 <div class="ingredient_img"><img decoding="async" loading="lazy" alt="" src="https://cdn3.gcooperp.com/storage/global_image/Carecella_hydra_soothing_mask_Pack/ingredient07.png" /></div>
 
 <div class="ingredient_txt">
-<div class="ingredient_tit"><strong>베타인</strong></div>
+<div class="ingredient_tit">베타인</div>
 
 <p>피부 보습에 도움을 줍니다.</p>
 </div>
@@ -1117,7 +1206,7 @@
 
 <div class="ingredient_R">
 <div class="ingredient_txt_R">
-<div class="ingredient_tit"><strong>병풀추출물</strong></div>
+<div class="ingredient_tit">병풀추출물</div>
 
 <p>호랑이 풀이라고도 불리우며 건조감 예방에 도움을 줍니다.</p>
 </div>
@@ -1132,18 +1221,18 @@
 <div class="ingredient_img"><img decoding="async" loading="lazy" alt="" src="https://cdn3.gcooperp.com/storage/global_image/Carecella_hydra_soothing_mask_Pack/ingredient010.png" /></div>
 
 <div class="ingredient_txt">
-<div class="ingredient_tit"><strong>글라이코실트레할로오스</strong></div>
+<div class="ingredient_tit">글라이코실트레할로오스</div>
 
-<p>옥수수 전분에서 유래된 당질로 수분을 간직하는 기능이 뛰어난 트레할로스의 유도체이며<br />
-수분 보유 능력 증진에 도움을 줍니다.</p>
+<p>옥수수 전분에서 유래된 당질로 수분을 간직하는 기능이 뛰어난 트레할로스의 유도체이며 수분 보유 능력 증진에 도움을 줍니다.</p>
 </div>
 </div>
-<!--ingredient--><!-- <div class="bdb"> </div> --><!-- <div class="ingredient_R">
+<!--ingredient--><!-- <div class="bdb"> </div>
+
+            <div class="ingredient_R">
                 <div class="ingredient_txt_R">
-                    <div class="ingredient_tit"><strong>글라이코실트레할로오스</strong></div>
+                    <div class="ingredient_tit">글라이코실트레할로오스</div>
 
-                    <p>옥수수 전분에서 유래된 당질로 수분을 간직하는 기능이 뛰어난 트레할로스의 유도체이며<br />
-                        수분 보유 능력 증진에 도움을 줍니다.</p>
+                    <p>옥수수 전분에서 유래된 당질로 수분을 간직하는 기능이 뛰어난 트레할로스의 유도체이며 수분 보유 능력 증진에 도움을 줍니다.</p>
                 </div>
 
                 <div class="ingredient_img"><img decoding="async" loading="lazy" alt=""
@@ -1162,8 +1251,9 @@
 <h3><span>독일 피부과학연구소</span><br />
 더마테스트(dermatest) 엑셀런트 획득</h3>
 
-<p>세계 최고 독일 피부과학연구소 더마테스트(dermatest)에 24시간, 48시간, 72시간 인체 피부<br />
-적용 실험을 의뢰<span>&ldquo;피부자극없음&rdquo;인 Excellent를 획득</span>하였습니다.</p>
+<p>세계 최고 독일 피부과학연구소 더마테스트(dermatest)에<br />
+24시간, 48시간, 72시간 인체 피부적용 실험을 의뢰<span>&ldquo;피부자극없음&rdquo;인<br />
+Excellent를 획득</span>하였습니다.</p>
 </div>
 <!--dermatest-->
 
@@ -1263,8 +1353,6 @@
 </div>
 </div>
 
-<div class="bdb">&nbsp;</div>
-
 <div class="recommend_section pt">
 <div class="recommend_check"><img decoding="async" loading="lazy" alt="" src="https://cdn3.gcooperp.com/storage/global_image/Carecella_hydra_soothing_mask_Pack/check.png" /></div>
 
@@ -1273,8 +1361,6 @@
 </div>
 </div>
 
-<div class="bdb">&nbsp;</div>
-
 <div class="recommend_section pt">
 <div class="recommend_check"><img decoding="async" loading="lazy" alt="" src="https://cdn3.gcooperp.com/storage/global_image/Carecella_hydra_soothing_mask_Pack/check.png" /></div>
 
@@ -1282,8 +1368,6 @@
 <p>필링 등 관리 후 <span>피부가 자극 받은 경우</span></p>
 </div>
 </div>
-
-<div class="bdb">&nbsp;</div>
 
 <div class="recommend_section pt">
 <div class="recommend_check"><img decoding="async" loading="lazy" alt="" src="https://cdn3.gcooperp.com/storage/global_image/Carecella_hydra_soothing_mask_Pack/check.png" /></div>
@@ -1302,8 +1386,8 @@
 <div class="certifi_info_subject">
 <h2>각종 인증 사항<br />
 <span>Certifications</span></h2>
-</div>
 <img decoding="async" loading="lazy" alt="" src="https://cdn3.gcooperp.com/storage/global_image/common_img/certifications.png" /></div>
+</div>
 <!--certifi_info_tit-->
 
 <div class="certifi_info_content">
@@ -1342,7 +1426,8 @@
 
 <div class="certifi_01_content">
 <div class="certifi_01_Detail">
-<h5>국제 화장품 규격(Cosmetics GMP)ISO 22716 인증 획득!</h5>
+<h5>국제 화장품 규격(Cosmetics GMP)<br />
+ISO 22716 인증 획득!</h5>
 
 <h6><span>ISO 22716</span>이란?</h6>
 
@@ -1371,6 +1456,62 @@
 <!--Product_detail_pag-->
                         
                     </div>
-                </div>
-                
-</div></div></div></div></div></body></html>
+                    <!-- FAQ 컨텐츠 박스 추가 20210128-->
+                    <div class="tab-view-box product_faq"> <div class="product_info">
+<div class="product_info-table">
+<ul>
+	<li>
+	<div class="faq_tit_q">Q.&nbsp;</div>
+
+	<div class="faq_cont_q">하이드라 수딩 마스크팩의 구성은?</div>
+	</li>
+	<li>
+	<div class="faq_tit_a">A.&nbsp;</div>
+
+	<div class="faq_cont_a">25g 의 1회용 마스크팩이 5개입 들어 있는 구성입니다.</div>
+	</li>
+	<li>
+	<div class="faq_tit_q">Q.&nbsp;</div>
+
+	<div class="faq_cont_q">하이드라 수딩 마스크팩은 일반 시트 마스크 인가요?</div>
+	</li>
+	<li>
+	<div class="faq_tit_a">A.&nbsp;</div>
+
+	<div class="faq_cont_a">네 하이드라 수딩 마스크팩은 일반 시트 마스크 제품 입니다.<br />
+	다만, 사용된 시트는 일반 부직포 원단이 아닌 환경을 생각한 큐프라 100% 원단으로, 우수한 밀착력과 편안함을 제공하는 고급 시트 입니다.</div>
+	</li>
+	<li>
+	<div class="faq_tit_q">Q.&nbsp;</div>
+
+	<div class="faq_cont_q">부착 시간은 얼마가 좋은가요?</div>
+	</li>
+	<li>
+	<div class="faq_tit_a">A.&nbsp;</div>
+
+	<div class="faq_cont_a">상세페이지의 제품 사용 방법에 표기 해드린 시간은 15~20분 부착을 권장 드리고 있습니다.</div>
+	</li>
+	<li>
+	<div class="faq_tit_q">Q.&nbsp;</div>
+
+	<div class="faq_cont_q">제품에 향이 없는데, 무향이 맞나요?</div>
+	</li>
+	<li>
+	<div class="faq_tit_a">A.&nbsp;</div>
+
+	<div class="faq_cont_a">네 하이드라 수딩 마스크팩은 무향으로, 향료가 함유 되지 않았으며 아로마 오일도 함유 되지 않은 제품입니다.</div>
+	</li>
+	<li>
+	<div class="faq_tit_q">Q.&nbsp;</div>
+
+	<div class="faq_cont_q">하이드라 수딩 마스크팩은 약산성 제품 인가요?</div>
+	</li>
+	<li>
+	<div class="faq_tit_a">A.&nbsp;</div>
+
+	<div class="faq_cont_a">네, PH 6.0 &plusmn; 1.0 으로 약산성 제품입니다.</div>
+	</li>
+</ul>
+</div>
+</div> </div>
+                    </div></div></div></div></div></body></html>
