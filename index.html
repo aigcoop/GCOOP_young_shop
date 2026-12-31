@@ -472,7 +472,13 @@ footer .disc{display:block;margin-top:10px;font-size:11px;line-height:1.55;color
 .setgo .sg-t em{font-style:normal;font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .setgo .sg-a{flex:none;display:flex;align-items:center;gap:2px;font-size:12.5px;font-weight:700;color:#fff;background:#e64980;padding:6px 10px;border-radius:999px}
 .setgo .sg-a .ico{width:14px;height:14px;stroke:#fff}
+.qty3 .qb{position:relative;overflow:visible}
+.qbadge{position:absolute;top:-11px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#e64980;color:#fff;font-size:10.5px;font-weight:700;line-height:1;padding:3px 6px;border-radius:999px;box-shadow:0 1px 3px rgba(0,0,0,.15);pointer-events:none}
+.qty3.qty3{overflow:visible;margin-top:12px}
+.qty3 .qb:first-child{border-radius:8px 0 0 8px}.qty3 .qb:last-child{border-radius:0 8px 8px 0}
 .qorig{color:var(--muted);font-size:12px;font-weight:400;margin-left:2px}
+.qeach{display:block;width:100%;margin-top:4px;font-size:13px;color:#d6336c;font-weight:600}
+.qeach b{font-size:14.5px;color:#d6336c}
 .buyrow{display:flex;gap:8px;align-items:stretch}
 .so{display:inline-block;background:#e5484d;color:#fff;font-size:11px;font-weight:700;padding:1px 6px;border-radius:6px;margin-right:4px;vertical-align:1px}
 .buyrow>a.b2{flex:1;min-width:0}
@@ -871,10 +877,11 @@ const qUrl = p => { const pk = pkOf(p); if(pk) return pk.url; const q = qOf(p); 
 const qTot = (p,q) => (p.qprice && p.qprice[q]) || p.member*q;
 const freeShip = p => pkOf(p) ? true : (p.member && qTot(p,qOf(p)) >= 50000);
 const pkOff = pk => pk.price > pk.member ? Math.round((1 - pk.member / pk.price) * 100) : 0;
+const qBadge = (p,k) => { const v = p.qprice && p.qprice[k]; if(!v) return ""; const r = Math.round((1 - v/(p.member*k))*100); return r>0 ? `<span class="qbadge">${r}% 더 할인</span>` : ""; };
 function qtyChips(p){
   if(p.soldout || (!p.qurl && !p.packs)) return "";
   const s = qsel[p.n], q = qOf(p), pk = pkOf(p);
-  const base = p.qurl ? `<div class="qty3" role="group" aria-label="수량 선택">${[1,2,3,4,5].filter(k=>k===1||p.qurl[k]).map(k=>`<button type="button" class="qb" data-qty="${p.n}:${k}" aria-pressed="${!pk && k===q}">${qU(p,k)}</button>`).join("")}</div>` : "";
+  const base = p.qurl ? `<div class="qty3" role="group" aria-label="수량 선택">${[1,2,3,4,5].filter(k=>k===1||p.qurl[k]).map(k=>`<button type="button" class="qb" data-qty="${p.n}:${k}" aria-pressed="${!pk && k===q}">${qBadge(p,k)}${qU(p,k)}</button>`).join("")}</div>` : "";
   const packs = p.packs ? `<div class="qpk" role="group" aria-label="스페셜팩 선택"><span class="qpk-t">스페셜팩으로 더 알뜰하게</span><div class="qpk-b">${p.packs.map((x,i)=>`<button type="button" class="qp" data-qty="${p.n}:p${i}" aria-pressed="${s===("p"+i)}"><b>${esc(x.l)}</b>${pkMon(p,x.l)}${pkOff(x)?`<small>${pkOff(x)}%↓</small>`:""}</button>`).join("")}</div></div>` : "";
   return `<div class="qrow"><span class="qlab">구매 수량 선택${p.unit?` <em class="qunit">1개 = 비누 ${p.unit}개입 1상자</em>`:p.mon?` <em class="qunit">1개 = ${p.mon}개월분${p.dose?` (${p.dose})`:""}</em>`:""}</span>${base}${packs}<span class="fship"${freeShip(p)?"":" data-off"}>택배비 무료</span></div>`;
 }
@@ -1092,7 +1099,7 @@ function renderPD(){
   const q = qOf(p), off = offPct(p);
   const mem = p.member && off ? `<div class="pp mem"><span class="pl">회원가 <em class="mo">${off}% 할인</em></span><b class="pv">${won(p.member)}<small>원</small></b></div>` : "";
   const pk = pkOf(p);
-  const sum = pk ? `<p class="pdsum"><span>${esc(pk.l)} 회원가</span> <b>${won(pk.member)}원</b> ${pk.q?`<em class="per">개당 ${won(Math.round(pk.member/pk.q))}원</em>`:""}<em>택배비 무료</em></p><p class="pkinfo">소비자가 <s>${won(pk.price)}원</s> · <button type="button" class="pklink" data-open="${pk.n}">팩 구성 자세히 보기 ›</button></p>` : p.member && p.qurl ? `<p class="pdsum"><span>${q}개${qX(p,q)} 회원가 합계</span> <b>${won(qTot(p,q))}원</b>${p.qprice&&p.qprice[q]?` <s class="qorig">${won(p.member*q)}원</s>`:""} ${qTot(p,q)>=50000?'<em>택배비 무료</em>':'<em class="fee">택배비 2,500원</em>'}</p>` : "";
+  const sum = pk ? `<p class="pdsum"><span>${esc(pk.l)} 회원가</span> <b>${won(pk.member)}원</b> ${pk.q?`<em class="per">개당 ${won(Math.round(pk.member/pk.q))}원</em>`:""}<em>택배비 무료</em></p><p class="pkinfo">소비자가 <s>${won(pk.price)}원</s> · <button type="button" class="pklink" data-open="${pk.n}">팩 구성 자세히 보기 ›</button></p>` : p.member && p.qurl ? `<p class="pdsum"><span>${q}개${qX(p,q)} 회원가 합계</span> <b>${won(qTot(p,q))}원</b>${p.qprice&&p.qprice[q]?` <s class="qorig">${won(p.member*q)}원</s><span class="qeach">개당 <b>${won(Math.round(p.qprice[q]/q))}원</b> · 낱개보다 ${won(p.member*q-p.qprice[q])}원 할인</span>`:""} ${qTot(p,q)>=50000?'<em>택배비 무료</em>':'<em class="fee">택배비 2,500원</em>'}</p>` : "";
   const multi = o.length > 1;
   const link = links[multi ? Math.min(curOpt, links.length-1) : 0];
   let buy;
